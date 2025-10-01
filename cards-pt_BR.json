@@ -1,0 +1,3412 @@
+[
+  {
+    "id": "T0073",
+    "name": "Determine Target Audiences",
+    "type": "Ataque",
+    "cost": 4,
+    "power": -17,
+    "description": "Determinando os públicos-alvo (segmentos da população) que receberão as narrativas e artefatos da campanha destinados a alcançar os fins estratégicos.",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "T0074",
+    "name": "Determine Strategic Ends",
+    "type": "Ataque",
+    "cost": 5,
+    "power": -22,
+    "description": "Determinando as metas ou objetivos da campanha. Exemplos incluem alcançar vantagem geopolítica, como minar a confiança em um adversário, obter vantagem política interna, alcançar ganho financeiro ou obter uma mudança de política,",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00006",
+    "name": "Charge for social media",
+    "type": "Defesa",
+    "cost": 4,
+    "power": 20,
+    "description": "Incluir uma opção de privacidade paga, por exemplo, pagar ao Facebook para que eles não coletem suas informações pessoais. Há exemplos de que isso não funciona, por exemplo, a maioria das pessoas não usa o ProtonMail, etc.",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00008",
+    "name": "Create shared fact-checking database",
+    "type": "Defesa",
+    "cost": 3,
+    "power": 14,
+    "description": "Compartilhar recursos de verificação de fatos - dicas, respostas, contramensagens, entre grupos de resposta.",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00010",
+    "name": "Enhanced privacy regulation for social media",
+    "type": "Defesa",
+    "cost": 3,
+    "power": 14,
+    "description": "Implementar padrões de privacidade mais fortes, para reduzir a capacidade de microdirecionar membros da comunidade.",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00012",
+    "name": "Platform regulation",
+    "type": "Defesa",
+    "cost": 7,
+    "power": 32,
+    "description": "Capacitar os reguladores existentes para governar as mídias sociais. Inclui: Incluir o papel das mídias sociais no quadro regulamentar para a mídia. A abordagem dos EUA precisará ser cuidadosamente elaborada para proteger os princípios da Primeira Emenda, criar a transparência necessária, garantir a responsabilidade e impor custos pelo não cumprimento. Inclui criar políticas que façam as mídias sociais policiem a desinformação e usar a legislação de fraude para limpar as mídias sociais.",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00013",
+    "name": "Rating framework for news",
+    "type": "Defesa",
+    "cost": 5,
+    "power": 21,
+    "description": "Isto é \"inoculação estratégica\", elevando os padrões do que as pessoas esperam em termos de evidência ao consumir notícias. Exemplo: ética jornalística ou órgão de licenciamento jornalístico. Incluir transcrições completas, links para fontes, adicionar itens.",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00016",
+    "name": "Censorship",
+    "type": "Defesa",
+    "cost": 3,
+    "power": 15,
+    "description": "Alterar e/ou bloquear a publicação/disseminação de informações controladas por criadores de desinformação. Não recomendado.",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00017",
+    "name": "Repair broken social connections",
+    "type": "Defesa",
+    "cost": 4,
+    "power": 20,
+    "description": "Por exemplo, usar uma campanha de mídia para promover a comunicação/atividades presenciais entre grupos. A técnica pode ser em termos de forçar uma verificação da realidade, conversando com as pessoas em vez de ler sobre \"bichos-papões\".",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00019",
+    "name": "Reduce effect of division-enablers",
+    "type": "Defesa",
+    "cost": 4,
+    "power": 16,
+    "description": "Inclui promover a comunicação construtiva envergonhando os facilitadores da divisão e promover manuais para expor esses facilitadores.",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00021",
+    "name": "Encourage in-person communication",
+    "type": "Defesa",
+    "cost": 3,
+    "power": 11,
+    "description": "Incentivar a comunicação fora da internet (offline).",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00022",
+    "name": "Innoculate. Positive campaign to promote feeling of safety",
+    "type": "Defesa",
+    "cost": 3,
+    "power": 12,
+    "description": "Usado para combater ataques baseados em habilidade e medo.",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00024",
+    "name": "Promote healthy narratives",
+    "type": "Defesa",
+    "cost": 4,
+    "power": 17,
+    "description": "Inclui a promoção de narrativas construtivas, ou seja, não polarizadoras (ex: pró-vida, pró-escolha, pró-EUA). Inclui a promoção de narrativas de identidade neutra.",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00026",
+    "name": "Shore up democracy based messages",
+    "type": "Defesa",
+    "cost": 7,
+    "power": 33,
+    "description": "Mensagens sobre, por exemplo, paz, liberdade. E torná-las atraentes. Inclui Empregar Informação e Construção de Narrativa a Serviço da Arte de Governar: Promover uma narrativa de transparência, veracidade, valores liberais e democracia. Implementar uma narrativa convincente através de mecanismos eficazes de comunicação. Reavaliar continuamente mensagens, mecanismos e públicos ao longo do tempo. Combater os esforços para manipular a mídia, minar os mercados livres e suprimir as liberdades políticas através da diplomacia pública.",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00027",
+    "name": "Create culture of civility",
+    "type": "Defesa",
+    "cost": 3,
+    "power": 14,
+    "description": "Isto é passivo. Inclui a promoção da civilidade como uma identidade que as pessoas defenderão.",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00073",
+    "name": "Inoculate populations through media literacy training",
+    "type": "Defesa",
+    "cost": 10,
+    "power": 46,
+    "description": "Usar treinamento para construir a resiliência de populações em risco. Educar sobre como lidar com a poluição da informação. Divulgar educação direcionada sobre por que é poluição. Construir resistência cultural ao conteúdo falso. Treinamento de alfabetização midiática para inocular contra o recrutamento de 'seitas'. Aproveitar bibliotecários/bibliotecas para o treinamento de alfabetização midiática. Inocular na linguagem. O planejamento estratégico está incluído, pois inocular a população tem valor estratégico. Recomenda-se treinamento baseado em currículo. Abrange detecção, negação e degradação.",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00096",
+    "name": "Strengthen institutions that are always truth tellers",
+    "type": "Defesa",
+    "cost": 3,
+    "power": 14,
+    "description": "Aumentar a credibilidade, visibilidade e alcance de influenciadores positivos no espaço da informação.",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00111",
+    "name": "Reduce polarisation by connecting and presenting sympathetic renditions of opposite views",
+    "type": "Defesa",
+    "cost": 2,
+    "power": 10,
+    "description": "",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00153",
+    "name": "Take pre-emptive action against actors' infrastructure",
+    "type": "Defesa",
+    "cost": 3,
+    "power": 15,
+    "description": "Alinhar ações cibernéticas ofensivas com operações de informação e abordagens de combate à desinformação, quando apropriado.",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00159",
+    "name": "Have a disinformation response plan",
+    "type": "Defesa",
+    "cost": 9,
+    "power": 41,
+    "description": "Por exemplo, criar um plano de campanha e um kit de ferramentas para a competição aquém do conflito armado (a 'zona cinzenta'). O plano deve levar em conta as próprias vulnerabilidades e pontos fortes, e não depender excessivamente de uma única ferramenta. Ele identificará e empregará um amplo espectro de poder nacional para deter, competir e combater (quando necessário) as abordagens de outros países.",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00161",
+    "name": "Coalition Building with stakeholders and Third-Party Inducements",
+    "type": "Defesa",
+    "cost": 5,
+    "power": 23,
+    "description": "Promover coalizões através de fronteiras e setores, abrangendo o público e o privado, bem como divisões estrangeiras e domésticas. Melhorar os mecanismos para colaborar, compartilhar informações e desenvolver abordagens coordenadas com o setor privado, aliados e parceiros.",
+    "parent_tactic": "TA01"
+  },
+  {
+    "id": "C00170",
+    "name": "elevate information as a critical domain of statecraft",
+    "type": "Defesa",
+    "cost": 6,
+    "power": 30,
+    "description": "Mudar de uma resposta reativa para uma proativa, com prioridade no compartilhamento de informações relevantes com o público e na mobilização do engajamento do setor privado. Avanços recentes em tecnologias orientadas por dados elevaram a informação como uma fonte de poder para influenciar o ambiente político e econômico.",
+    "parent_tactic": "TA01"
+  },
+    {
+      "id": "C00174",
+      "name": "Create a healthier news environment",
+      "type": "Defesa",
+      "cost": 8,
+      "power": 36,
+      "description": "Imprensa livre e justa: criar um compromisso bipartidário e patriótico com a liberdade de imprensa. Notar a diferença entre notícias e editorial. Construir fontes de notícias alternativas: criar fontes de notícias alternativas em idiomas locais para combater veículos de propaganda em idiomas locais. Deslegitimar o ciclo de notícias de 24 horas. Inclui Fornecer uma alternativa ao conteúdo de desinformação, expandindo e melhorando o conteúdo local: Desenvolver conteúdo que possa deslocar narrativas com motivação geopolítica em todo o ambiente de mídia, tanto novo quanto antigo.",
+      "parent_tactic": "TA01"
+    },
+    {
+      "id": "C00176",
+      "name": "Improve Coordination amongst stakeholders: public and private",
+      "type": "Defesa",
+      "cost": 12,
+      "power": 57,
+      "description": "Os desafios da desinformação coordenada são cada vez mais multidisciplinares, e poucas organizações dentro das estruturas de segurança nacional estão equipadas com a capacidade de amplo espectro para combater eficazmente táticas de conflito de grande escala em tempo real. Um Grupo de Ação de Segurança Cognitiva (CSAG), semelhante ao Grupo de Segurança de Contraterrorismo (CSG), poderia impulsionar o alinhamento interagências em áreas como a narrativa estratégica e a conexão entre operações cibernéticas e de informação.",
+      "parent_tactic": "TA01"
+    },
+    {
+      "id": "C00190",
+      "name": "open engagement with civil society",
+      "type": "Defesa",
+      "cost": 7,
+      "power": 32,
+      "description": "Engajamento aberto do governo com a sociedade civil como um controle independente sobre a ação e as mensagens do governo. O governo busca coordenar e sincronizar temas narrativos com aliados e parceiros, calibrando a ação em casos onde elementos nesses países possam ter sido cooptados por nações concorrentes. Inclui 'lutar na luz': Usar a liderança nas artes, entretenimento e mídia para destacar e construir sobre os princípios fundamentais da democracia.",
+      "parent_tactic": "TA01"
+    },
+    {
+      "id": "C00205",
+      "name": "strong dialogue between the federal government and private sector to encourage better reporting",
+      "type": "Defesa",
+      "cost": 4,
+      "power": 17,
+      "description": "Aumentar a resiliência cívica através da parceria com a comunidade empresarial para combater ameaças da 'zona cinzenta' e garantir mecanismos adequados de denúncia e fiscalização.",
+      "parent_tactic": "TA01"
+    },
+    {
+      "id": "C00212",
+      "name": "build public resilience by making civil society more vibrant",
+      "type": "Defesa",
+      "cost": 3,
+      "power": 14,
+      "description": "Aumentar a experiência no serviço público e apoiar uma educação cívica e histórica mais ampla.",
+      "parent_tactic": "TA01"
+    },
+    {
+      "id": "C00220",
+      "name": "Develop a monitoring and intelligence plan",
+      "type": "Defesa",
+      "cost": 4,
+      "power": 17,
+      "description": "Crie um plano de resposta à desinformação antes que seja necessário. Inclua conexões/contatos necessários, contramensagens esperadas, etc.",
+      "parent_tactic": "TA01"
+    },
+    {
+      "id": "C00221",
+      "name": "Run a disinformation red team, and design mitigation factors",
+      "type": "Defesa",
+      "cost": 3,
+      "power": 13,
+      "description": "Incluir planos PACE - Primário, Alternativo, de Contingência, Emergência.",
+      "parent_tactic": "TA01"
+    },
+    {
+      "id": "C00223",
+      "name": "Strengthen Trust in social media platforms",
+      "type": "Defesa",
+      "cost": 4,
+      "power": 18,
+      "description": "Melhorar a confiança nas respostas à desinformação das mídias sociais e outras plataformas. Exemplos incluem a criação de maior transparência em suas ações e algoritmos.",
+      "parent_tactic": "TA01"
+    },
+    {
+      "id": "T0002",
+      "name": "Facilitate State Propaganda",
+      "type": "Ataque",
+      "cost": 3,
+      "power": -15,
+      "description": "Organizar cidadãos em torno de mensagens pró-estado. Coordenar grupos pagos ou voluntários para impulsionar a propaganda estatal.",
+      "parent_tactic": "TA02"
+    },
+    {
+      "id": "T0066",
+      "name": "Degrade Adversary",
+      "type": "Ataque",
+      "cost": 4,
+      "power": -18,
+      "description": "Planejar para degradar a imagem ou a capacidade de agir de um adversário. Isso pode incluir a preparação e o uso de informações prejudiciais sobre as ações ou reputação do adversário.",
+      "parent_tactic": "TA02"
+    },
+    {
+      "id": "T0075",
+      "name": "Dismiss",
+      "type": "Ataque",
+      "cost": 4,
+      "power": -20,
+      "description": "Rebater as críticas, rejeitando seus críticos. Isso pode ser argumentando que os críticos usam um padrão diferente para você do que para outros atores ou para si mesmos; ou argumentando que a crítica deles é tendenciosa.",
+      "parent_tactic": "TA02"
+    },
+    {
+      "id": "T0075.001",
+      "name": "Discredit Credible Sources",
+      "type": "Ataque",
+      "cost": 4,
+      "power": -18,
+      "description": "Planejar para deslegitimar o cenário da mídia e degradar a confiança do público nas reportagens, desacreditando fontes críveis. Isso facilita a promoção do conteúdo da operação de influência.",
+      "parent_tactic": "TA02"
+    },
+    {
+      "id": "T0076",
+      "name": "Distort",
+      "type": "Ataque",
+      "cost": 3,
+      "power": -15,
+      "description": "Torcer a narrativa. Pegar informações, ou artefatos como imagens, e mudar o enquadramento em torno deles.",
+      "parent_tactic": "TA02"
+    },
+    {
+      "id": "T0077",
+      "name": "Distract",
+      "type": "Ataque",
+      "cost": 4,
+      "power": -17,
+      "description": "Desviar a atenção para uma narrativa ou ator diferente, por exemplo, acusando os críticos da mesma atividade pela qual eles o acusaram (ex: brutalidade policial).",
+      "parent_tactic": "TA02"
+    },
+    {
+      "id": "T0078",
+      "name": "Dismay",
+      "type": "Ataque",
+      "cost": 3,
+      "power": -15,
+      "description": "Ameaçar o crítico ou narrador dos eventos. Por exemplo, ameaçar jornalistas ou veículos de notícias que estão reportando uma história.",
+      "parent_tactic": "TA02"
+    },
+    {
+      "id": "T0079",
+      "name": "Divide",
+      "type": "Ataque",
+      "cost": 3,
+      "power": -13,
+      "description": "Criar conflito entre subgrupos, para ampliar as divisões em uma comunidade.",
+      "parent_tactic": "TA02"
+    },
+    {
+      "id": "C00009",
+      "name": "Educate high profile influencers on best practices",
+      "type": "Defesa",
+      "cost": 4,
+      "power": 19,
+      "description": "Encontrar influenciadores online. Fornecer treinamento sobre os mecanismos de desinformação, como identificar campanhas e/ou como contribuir para as respostas por meio de contramensagens, impulsionando sites de informação, etc.",
+      "parent_tactic": "TA02"
+    },
+    {
+      "id": "C00011",
+      "name": "Media literacy. Games to identify fake news",
+      "type": "Defesa",
+      "cost": 3,
+      "power": 14,
+      "description": "Criar e usar jogos para mostrar às pessoas a mecânica da desinformação e como combatê-la.",
+      "parent_tactic": "TA02"
+    },
+    {
+      "id": "C00028",
+      "name": "Make information provenance available",
+      "type": "Defesa",
+      "cost": 5,
+      "power": 25,
+      "description": "Registro de auditoria em blockchain e validação com descriptografia colaborativa para postar comentários. Usar a tecnologia blockchain para exigir validação colaborativa antes que posts ou comentários sejam enviados. Isso poderia ser usado para ajustar o peso do 'upvote' por meio de um fator de confiança de pessoas e organizações em que você confia, ou outros critérios.",
+      "parent_tactic": "TA02"
+    },
+    {
+      "id": "C00029",
+      "name": "Create fake website to issue counter narrative and counter narrative through physical merchandise",
+      "type": "Defesa",
+      "cost": 3,
+      "power": 14,
+      "description": "Criar sites em 'vazios de desinformação' - espaços onde as pessoas estão procurando por desinformação conhecida.",
+      "parent_tactic": "TA02"
+    },
+    {
+      "id": "C00030",
+      "name": "Develop a compelling counter narrative (truth based)",
+      "type": "Defesa",
+      "cost": 2,
+      "power": 10,
+      "description": "",
+      "parent_tactic": "TA02"
+    },
+    {
+      "id": "C00031",
+      "name": "Dilute the core narrative - create multiple permutations, target / amplify",
+      "type": "Defesa",
+      "cost": 4,
+      "power": 19,
+      "description": "Criar narrativas concorrentes. Incluído 'Facilitar a Propaganda do Estado', pois diluir a narrativa pode ter um efeito na narrativa pró-estado usada por voluntários, ou diminuir seu envolvimento.",
+      "parent_tactic": "TA02"
+    },
+    {
+      "id": "C00060",
+      "name": "Legal action against for-profit engagement factories",
+      "type": "Defesa",
+      "cost": 3,
+      "power": 13,
+      "description": "Tomar medidas legais contra 'fábricas' com fins lucrativos que criam desinformação.",
+      "parent_tactic": "TA02"
+    },
+    {
+      "id": "C00070",
+      "name": "Block access to disinformation resources",
+      "type": "Defesa",
+      "cost": 7,
+      "power": 34,
+      "description": "Recursos = contas, canais, etc. Bloquear o acesso à plataforma. Atacar um adversário com DDoS. No momento crítico, para negar um objetivo do adversário. Uma resposta rápida a uma história proto-viral afetará sua capacidade de se espalhar e levantar questões sobre sua legitimidade. Hashtag: Contra a plataforma, afogando a hashtag. Otimização de Mecanismos de Busca: A performance subótima do site afeta seu ranking nos motores de busca, o que interpreto como 'bloquear o acesso a uma plataforma'.",
+      "parent_tactic": "TA02"
+    },
+    {
+      "id": "C00092",
+      "name": "Establish a truth teller reputation score for influencers",
+      "type": "Defesa",
+      "cost": 4,
+      "power": 18,
+      "description": "Inclui 'Estabelecer uma pontuação de reputação de 'porta-voz da verdade' para influenciadores' e 'Pontuações de reputação para usuários de mídias sociais'. Influenciadores são indivíduos ou contas com muitos seguidores.",
+      "parent_tactic": "TA02"
+    },
+    {
+      "id": "C00144",
+      "name": "Buy out troll farm employees / offer them jobs",
+      "type": "Defesa",
+      "cost": 3,
+      "power": 14,
+      "description": "Degradar a infraestrutura. Poderia, por exemplo, pagar para não agirem por 30 dias. Não recomendado.",
+      "parent_tactic": "TA02"
+    },
+      {
+        "id": "C00156",
+        "name": "Better tell your country or organization story",
+        "type": "Defesa",
+        "cost": 6,
+        "power": 27,
+        "description": "Atividades de engajamento civil conduzidas por parte das forças EFP. A OTAN deve igualmente fornecer apoio e treinamento, quando necessário, para assuntos públicos locais e outro pessoal de comunicação. O governo local e o pessoal de relações públicas militares podem desempenhar seu papel na criação e disseminação de conteúdo divertido e compartilhável que apoie a missão da EFP.",
+        "parent_tactic": "TA02"
+      },
+      {
+        "id": "C00164",
+        "name": "compatriot policy",
+        "type": "Defesa",
+        "cost": 4,
+        "power": 18,
+        "description": "proteger os interesses desta população e, mais importante, influenciar a população a apoiar causas pró-Rússia e influenciar efetivamente a política de seus vizinhos.",
+        "parent_tactic": "TA02"
+      },
+      {
+        "id": "C00169",
+        "name": "develop a creative content hub",
+        "type": "Defesa",
+        "cost": 4,
+        "power": 20,
+        "description": "doadores internacionais doarão para um fundo que pagará um comitê de especialistas locais que, por sua vez, gerenciará e distribuirá o dinheiro para produtores e emissoras de língua russa que apresentarem vários projetos.",
+        "parent_tactic": "TA02"
+      },
+      {
+        "id": "C00207",
+        "name": "Run a competing disinformation campaign - not recommended",
+        "type": "Defesa",
+        "cost": 2,
+        "power": 10,
+        "description": "",
+        "parent_tactic": "TA02"
+      },
+      {
+        "id": "C00222",
+        "name": "Tabletop simulations",
+        "type": "Defesa",
+        "cost": 3,
+        "power": 15,
+        "description": "Simular campanhas de desinformação e as respostas a elas, antes que as campanhas aconteçam.",
+        "parent_tactic": "TA02"
+      },
+      {
+        "id": "T0016",
+        "name": "Create Clickbait",
+        "type": "Ataque",
+        "cost": 4,
+        "power": -16,
+        "description": "Criar manchetes que chamam a atenção (indignação, dúvida, humor) necessárias para gerar tráfego e engajamento. Este é um ativo chave.",
+        "parent_tactic": "TA05"
+      },
+      {
+        "id": "T0018",
+        "name": "Purchase Targeted Advertisements",
+        "type": "Ataque",
+        "cost": 3,
+        "power": -13,
+        "description": "Criar ou financiar anúncios direcionados a populações específicas.",
+        "parent_tactic": "TA05"
+      },
+      {
+        "id": "T0101",
+        "name": "Create Localized Content",
+        "type": "Ataque",
+        "cost": 6,
+        "power": -30,
+        "description": "Conteúdo localizado refere-se a conteúdo que atrai uma comunidade específica de indivíduos, muitas vezes em áreas geográficas definidas. Uma operação pode criar conteúdo localizado usando o idioma e dialetos locais para ressoar com seu público-alvo e se misturar com outras notícias locais e mídias sociais. O conteúdo localizado pode ajudar uma operação a aumentar a legitimidade, evitar a detecção e complicar a atribuição externa.",
+        "parent_tactic": "TA05"
+      },
+      {
+        "id": "T0102",
+        "name": "Leverage Echo Chambers/Filter Bubbles",
+        "type": "Ataque",
+        "cost": 9,
+        "power": -45,
+        "description": "Uma câmara de eco refere-se a um subgrupo da internet, muitas vezes com linhas ideológicas, onde os indivíduos só se envolvem com 'outros com os quais já concordam'. Uma bolha de filtro refere-se ao posicionamento de um indivíduo por um algoritmo em conteúdo com o qual ele concorda ou se envolve regularmente, possivelmente prendendo o usuário em uma bolha de sua própria criação. Câmaras de eco e bolhas de filtro ajudam a reforçar vieses e conteúdos semelhantes para os mesmos membros do público-alvo.",
+        "parent_tactic": "TA05"
+      },
+      {
+        "id": "T0102.001",
+        "name": "Use existing Echo Chambers/Filter Bubbles",
+        "type": "Ataque",
+        "cost": 3,
+        "power": -12,
+        "description": "Usar Câmaras de Eco/Bolhas de Filtro existentes.",
+        "parent_tactic": "TA05"
+      },
+      {
+        "id": "T0102.002",
+        "name": "Create Echo Chambers/Filter Bubbles",
+        "type": "Ataque",
+        "cost": 3,
+        "power": -11,
+        "description": "Criar Câmaras de Eco/Bolhas de Filtro.",
+        "parent_tactic": "TA05"
+      },
+      {
+        "id": "T0102.003",
+        "name": "Exploit Data Voids",
+        "type": "Ataque",
+        "cost": 17,
+        "power": -83,
+        "description": "Um vazio de dados refere-se a uma palavra ou frase que resulta em poucos dados, dados manipuladores ou de baixa qualidade nos motores de busca. Voids de dados são difíceis de detectar e relativamente inofensivos até serem explorados por uma entidade que visa proliferar rapidamente informações falsas ou enganosas durante um fenômeno que causa um grande número de indivíduos a pesquisar o termo ou frase.",
+        "parent_tactic": "TA05"
+      },
+      {
+        "id": "C00065",
+        "name": "Reduce political targeting",
+        "type": "Defesa",
+        "cost": 3,
+        "power": 13,
+        "description": "Inclui 'proibir o microdirecionamento político' e 'proibir anúncios políticos'.",
+        "parent_tactic": "TA05"
+      },
+      {
+        "id": "C00066",
+        "name": "Co-opt a hashtag and drown it out (hijack it back)",
+        "type": "Defesa",
+        "cost": 3,
+        "power": 12,
+        "description": "Inundar uma hashtag relacionada à desinformação com outro conteúdo.",
+        "parent_tactic": "TA05"
+      },
+      {
+        "id": "C00130",
+        "name": "Mentorship: elders, youth, credit. Learn vicariously.",
+        "type": "Defesa",
+        "cost": 3,
+        "power": 12,
+        "description": "Treinar influenciadores locais no combate à desinformação.",
+        "parent_tactic": "TA05"
+      },
+      {
+        "id": "C00178",
+        "name": "Fill information voids with non-disinformation content",
+        "type": "Defesa",
+        "cost": 4,
+        "power": 20,
+        "description": "1) Poluir os vazios de dados com conteúdo saudável (Gatinhos! Babyshark!). 2) Preencher os vazios de dados com informações relevantes, por exemplo, aumentar a programação em russo em áreas sujeitas à desinformação russa.",
+        "parent_tactic": "TA05"
+      },
+      {
+        "id": "C00216",
+        "name": "Use advertiser controls to stem flow of funds to bad actors",
+        "type": "Defesa",
+        "cost": 3,
+        "power": 12,
+        "description": "Impedir que a receita de anúncios vá para domínios de desinformação.",
+        "parent_tactic": "TA05"
+      },
+      {
+        "id": "T0015",
+        "name": "Create hashtags and search artifacts",
+        "type": "Ataque",
+        "cost": 8,
+        "power": -39,
+        "description": "Crie uma ou mais hashtags e/ou grupos de hashtags. Muitas campanhas baseadas em incidentes criarão hashtags para promover seu evento fabricado. Criar uma hashtag para um incidente pode ter dois efeitos importantes: 1. Criar uma percepção de realidade em torno de um evento e 2. Divulgar a história mais amplamente através de listas de tendências e comportamento de busca.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0019",
+        "name": "Generate information pollution",
+        "type": "Ataque",
+        "cost": 5,
+        "power": -22,
+        "description": "Inundar canais sociais; direcionar tráfego/engajamento para todos os ativos; criar aura/senso/percepção de onipresença/consenso (a favor ou contra ou ambos simultaneamente) de um problema ou tópico. 'Nada é verdade, mas tudo é possível.' Semelhante a uma campanha de astroturfing.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0019.001",
+        "name": "Create fake research",
+        "type": "Ataque",
+        "cost": 5,
+        "power": -21,
+        "description": "Criar pesquisa acadêmica falsa. Exemplo: pesquisas falsas de ciências sociais são frequentemente direcionadas a questões sociais polêmicas como gênero, raça e sexualidade. Pesquisas científicas falsas podem visar o debate sobre Ciência Climática ou pseudociência como o movimento anti-vacina.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0019.002",
+        "name": "Hijack Hashtags",
+        "type": "Ataque",
+        "cost": 5,
+        "power": -21,
+        "description": "O sequestro de hashtag ocorre quando os usuários 'usam uma hashtag em alta para promover tópicos substancialmente diferentes de seu contexto recente' (VanDam e Tan, 2016) ou 'para promover a própria agenda de mídia social' (Darius e Stephany, 2019).",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0023",
+        "name": "Distort facts",
+        "type": "Ataque",
+        "cost": 4,
+        "power": -18,
+        "description": "Mudar, torcer ou exagerar fatos existentes para construir uma narrativa que difere da realidade. Exemplos: imagens e ideias podem ser distorcidas ao serem colocadas em um conteúdo impróprio.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0023.001",
+        "name": "Reframe Context",
+        "type": "Ataque",
+        "cost": 5,
+        "power": -24,
+        "description": "Reenquadrar o contexto refere-se a remover um evento de seu contexto circundante para distorcer seu significado pretendido. Em vez de negar que um evento ocorreu, reenquadrar o contexto enquadra um evento de uma maneira que pode levar o público-alvo a tirar uma conclusão diferente sobre suas intenções.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0023.002",
+        "name": "Edit Open-Source Content",
+        "type": "Ataque",
+        "cost": 6,
+        "power": -26,
+        "description": "Uma operação de influência pode editar conteúdo de código aberto, como blogs colaborativos ou enciclopédias, para promover suas narrativas em veículos com credibilidade e audiências existentes. A edição de conteúdo de código aberto pode permitir que uma operação publique conteúdo em plataformas sem dedicar recursos à criação e manutenção de seus próprios ativos.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0084",
+        "name": "Reuse Existing Content",
+        "type": "Ataque",
+        "cost": 5,
+        "power": -21,
+        "description": "Quando uma operação recicla conteúdo de suas próprias operações anteriores ou plagia de operações externas. Uma operação pode 'lavar' informações para conservar recursos que, de outra forma, seriam utilizados para desenvolver novo conteúdo.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0084.001",
+        "name": "Use Copypasta",
+        "type": "Ataque",
+        "cost": 5,
+        "power": -22,
+        "description": "Copypasta refere-se a um pedaço de texto que foi copiado e colado várias vezes em várias plataformas online. A forma final de um copypasta pode diferir de seu texto original, pois os usuários adicionam, excluem ou editam o conteúdo ao repostar o texto.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0084.002",
+        "name": "Plagiarize Content",
+        "type": "Ataque",
+        "cost": 5,
+        "power": -23,
+        "description": "Uma operação de influência pode pegar conteúdo de outras fontes sem a devida atribuição. Este conteúdo pode ser desinformação compartilhada por outros sem intenção maliciosa, mas agora aproveitada pela campanha, ou desinformação de outras fontes.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0084.003",
+        "name": "Deceptively Labeled or Translated",
+        "type": "Ataque",
+        "cost": 4,
+        "power": -17,
+        "description": "Uma operação de influência pode pegar conteúdo autêntico de outras fontes e adicionar rótulos enganosos ou traduzir o conteúdo de forma enganosa para outros idiomas.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0084.004",
+        "name": "Appropriate Content",
+        "type": "Ataque",
+        "cost": 7,
+        "power": -33,
+        "description": "Uma operação de influência pode pegar conteúdo de outras fontes com a devida atribuição. Exemplos incluem a apropriação de conteúdo de um site de notícias não autêntico para outro site ou rede de notícias não autêntica de maneiras que se alinhem com o licenciamento ou os termos de serviço dos originadores.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0085",
+        "name": "Develop Text-based Content",
+        "type": "Ataque",
+        "cost": 4,
+        "power": -17,
+        "description": "Criação e edição de artefatos baseados em texto falsos ou enganosos, muitas vezes alinhados com uma ou mais narrativas específicas, para uso em uma campanha de desinformação.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0085.001",
+        "name": "Develop AI-Generated Text",
+        "type": "Ataque",
+        "cost": 7,
+        "power": -34,
+        "description": "Textos gerados por IA referem-se a textos sintéticos compostos por computadores usando tecnologia de IA geradora de texto. A geração autônoma refere-se a conteúdo criado por um bot sem intervenção humana. Uma operação de influência pode usar 'read fakes' ou geração autônoma para desenvolver e distribuir rapidamente conteúdo para o público-alvo.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0085.002",
+        "name": "Develop False or Altered Documents",
+        "type": "Ataque",
+        "cost": 3,
+        "power": -11,
+        "description": "Desenvolver Documentos Falsos ou Alterados.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0085.003",
+        "name": "Develop Inauthentic News Articles",
+        "type": "Ataque",
+        "cost": 3,
+        "power": -15,
+        "description": "Uma operação de influência pode desenvolver artigos de notícias falsos ou enganosos alinhados aos seus objetivos ou narrativas de campanha.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0086",
+        "name": "Develop Image-based Content",
+        "type": "Ataque",
+        "cost": 5,
+        "power": -24,
+        "description": "Criação e edição de artefatos visuais falsos ou enganosos, muitas vezes alinhados com uma ou mais narrativas específicas, para uso em uma campanha de desinformação. Isso pode incluir fotografar situações da vida real encenadas, reaproveitar imagens digitais existentes ou usar tecnologias de criação e edição de imagens.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0086.001",
+        "name": "Develop Memes",
+        "type": "Ataque",
+        "cost": 7,
+        "power": -33,
+        "description": "Memes são um dos tipos de artefato mais importantes em toda a propaganda computacional. Eles unem referência e comentário; imagem e narrativa; emoção e mensagem. Os memes são uma ferramenta poderosa e o coração das campanhas de influência modernas.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0086.002",
+        "name": "Develop AI-Generated Images (Deepfakes)",
+        "type": "Ataque",
+        "cost": 5,
+        "power": -21,
+        "description": "Deepfakes referem-se a fotos, vídeos ou trechos de áudio falsificados gerados por IA. Uma operação de influência pode usar deepfakes para retratar uma situação não autêntica, recriando sinteticamente o rosto, corpo, voz e gestos físicos de um indivíduo.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0086.003",
+        "name": "Deceptively Edit Images (Cheap fakes)",
+        "type": "Ataque",
+        "cost": 4,
+        "power": -19,
+        "description": "Cheap fakes utilizam medidas menos sofisticadas para alterar uma imagem, vídeo ou áudio, por exemplo, diminuindo a velocidade, acelerando ou cortando a filmagem para criar um falso contexto em torno de uma imagem ou evento.",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0086.004",
+        "name": "Aggregate Information into Evidence Collages",
+        "type": "Ataque",
+        "cost": 3,
+        "power": -12,
+        "description": "Arquivos de imagem que agregam evidências positivas (Joan Donovan).",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0087",
+        "name": "Develop Video-based Content",
+        "type": "Ataque",
+        "cost": 6,
+        "power": -26,
+        "description": "Criação e edição de artefatos de vídeo falsos ou enganosos, muitas vezes alinhados com uma ou mais narrativas específicas, para uso em uma campanha de desinformação. Isso pode incluir a encenação de vídeos de situações supostamente reais, a reutilização de artefatos de vídeo existentes ou o uso de tecnologias de criação e edição de vídeo geradas por IA (incluindo deepfakes).",
+        "parent_tactic": "TA06"
+      },
+      {
+        "id": "T0087.001",
+        "name": "Develop AI-Generated Videos (Deepfakes)",
+        "type": "Ataque",
+        "cost": 5,
+        "power": -21,
+        "description": "Deepfakes referem-se a fotos, vídeos ou trechos de áudio falsificados gerados por IA. Uma operação de influência pode usar deepfakes para retratar uma situação não autêntica, recriando sinteticamente o rosto, corpo, voz e gestos físicos de um indivíduo.",
+        "parent_tactic": "TA06"
+      },
+        {
+          "id": "T0087.002",
+          "name": "Deceptively Edit Video (Cheap fakes)",
+          "type": "Ataque",
+          "cost": 4,
+          "power": -19,
+          "description": "Cheap fakes utilizam medidas menos sofisticadas para alterar uma imagem, vídeo ou áudio, por exemplo, diminuindo a velocidade, acelerando ou cortando a filmagem para criar um falso contexto em torno de uma imagem ou evento.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "T0088",
+          "name": "Develop Audio-based Content",
+          "type": "Ataque",
+          "cost": 6,
+          "power": -27,
+          "description": "Criação e edição de artefatos de áudio falsos ou enganosos, muitas vezes alinhados com uma ou mais narrativas específicas, para uso em uma campanha de desinformação. Isso pode incluir a criação de conteúdo de áudio completamente novo, a reutilização de artefatos de áudio existentes (incluindo cheap fakes) ou o uso de tecnologias de criação e edição de áudio geradas por IA (incluindo deepfakes).",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "T0088.001",
+          "name": "Develop AI-Generated Audio (Deepfakes)",
+          "type": "Ataque",
+          "cost": 5,
+          "power": -21,
+          "description": "Deepfakes referem-se a fotos, vídeos ou trechos de áudio falsificados gerados por IA. Uma operação de influência pode usar deepfakes para retratar uma situação não autêntica, recriando sinteticamente o rosto, corpo, voz e gestos físicos de um indivíduo.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "T0088.002",
+          "name": "Deceptively Edit Audio (Cheap fakes)",
+          "type": "Ataque",
+          "cost": 4,
+          "power": -19,
+          "description": "Cheap fakes utilizam medidas menos sofisticadas para alterar uma imagem, vídeo ou áudio, por exemplo, diminuindo a velocidade, acelerando ou cortando a filmagem para criar um falso contexto em torno de uma imagem ou evento.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "T0089",
+          "name": "Obtain Private Documents",
+          "type": "Ataque",
+          "cost": 6,
+          "power": -30,
+          "description": "Obtenção de documentos que não estão publicamente disponíveis, por quaisquer meios - legais ou ilegais, com muitos ou poucos recursos. Estes documentos podem ser autênticos não públicos, autênticos não públicos que foram alterados, ou documentos não autênticos destinados a parecerem autênticos. Todos estes tipos de documentos podem ser 'vazados' em fases posteriores da operação.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "T0089.001",
+          "name": "Obtain Authentic Documents",
+          "type": "Ataque",
+          "cost": 4,
+          "power": -20,
+          "description": "Obter documentos autênticos que não estão publicamente disponíveis, por quaisquer meios. Estes documentos podem ser 'vazados' em fases posteriores da operação.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "T0089.002",
+          "name": "Create Inauthentic Documents",
+          "type": "Ataque",
+          "cost": 4,
+          "power": -18,
+          "description": "Criar documentos não autênticos destinados a parecerem documentos autênticos não públicos. Estes documentos podem ser 'vazados' em fases posteriores da operação.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "T0089.003",
+          "name": "Alter Authentic Documents",
+          "type": "Ataque",
+          "cost": 4,
+          "power": -19,
+          "description": "Alterar documentos autênticos (públicos ou não) para atingir os objetivos da campanha. Os documentos alterados, destinados a parecerem autênticos, podem ser 'vazados' em fases posteriores da operação.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00014",
+          "name": "Real-time updates to fact-checking database",
+          "type": "Defesa",
+          "cost": 4,
+          "power": 16,
+          "description": "Atualizar bancos de dados e recursos de verificação de fatos em tempo real. Especialmente importante para eventos com tempo limitado, como desastres naturais.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00032",
+          "name": "Hijack content and link to truth- based info",
+          "type": "Defesa",
+          "cost": 2,
+          "power": 10,
+          "description": "Link para a plataforma",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00071",
+          "name": "Block source of pollution",
+          "type": "Defesa",
+          "cost": 3,
+          "power": 14,
+          "description": "Bloquear websites, contas, grupos, etc., conectados a desinformação e outra poluição informacional.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00072",
+          "name": "Remove non-relevant content from special interest groups - not recommended",
+          "type": "Defesa",
+          "cost": 3,
+          "power": 15,
+          "description": "Verificar grupos de interesse especial (ex: médico, tricô) por conteúdo não relacionado e ligado à desinformação, e removê-lo.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00074",
+          "name": "Identify and delete or rate limit identical content",
+          "type": "Defesa",
+          "cost": 2,
+          "power": 10,
+          "description": "C00000",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00075",
+          "name": "normalise language",
+          "type": "Defesa",
+          "cost": 3,
+          "power": 15,
+          "description": "Normalizar a linguagem em torno da desinformação; dar às pessoas as palavras para os tipos de artefatos e efeitos.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00076",
+          "name": "Prohibit images in political discourse channels",
+          "type": "Defesa",
+          "cost": 3,
+          "power": 12,
+          "description": "Tornar os canais de discussão política apenas de texto.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00078",
+          "name": "Change Search Algorithms for Disinformation Content",
+          "type": "Defesa",
+          "cost": 4,
+          "power": 18,
+          "description": "Inclui 'mudar algoritmos de busca de imagens para grupos de ódio e extremistas' e 'mudar algoritmos de busca para consultas de ódio e extremistas para mostrar conteúdo simpático ao lado oposto'.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00080",
+          "name": "Create competing narrative",
+          "type": "Defesa",
+          "cost": 4,
+          "power": 16,
+          "description": "Criar contranarrativas, ou narrativas que competem nos mesmos espaços que as narrativas de desinformação. Também pode ser degradar.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00081",
+          "name": "Highlight flooding and noise, and explain motivations",
+          "type": "Defesa",
+          "cost": 4,
+          "power": 17,
+          "description": "Descreditar apontando o 'ruído' e informando o público que 'inundar' é uma técnica de campanhas de desinformação; apontar o objetivo pretendido do 'ruído'.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00082",
+          "name": "Ground truthing as automated response to pollution",
+          "type": "Defesa",
+          "cost": 2,
+          "power": 10,
+          "description": "Também inoculação.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00084",
+          "name": "Modify disinformation narratives, and rebroadcast them",
+          "type": "Defesa",
+          "cost": 6,
+          "power": 30,
+          "description": "Inclui 'reformulação da mensagem com pílula de veneno' e 'roubar suas verdades'. Muitas técnicas envolvem promoção que pode ser manipulada. Por exemplo, financiamentos online ou comícios podem ser anunciados, através de canais comprometidos ou falsos, como sendo associados a atores de 'extrema-direita/esquerda/etc'.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00085",
+          "name": "Mute content",
+          "type": "Defesa",
+          "cost": 7,
+          "power": 35,
+          "description": "Limitar a taxa de conteúdo de desinformação. Reduz seus efeitos, sem incorrer em preocupações com censura. Arquivos online de conteúdo são úteis para análise de inteligência e transparência pública, mas precisarão de silenciamento ou marcação/exposição semelhantes aos associados a maus atores.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00086",
+          "name": "Distract from noise with addictive content",
+          "type": "Defesa",
+          "cost": 5,
+          "power": 25,
+          "description": "Exemplo: Inserir links ou conteúdos viciantes em discussões de materiais de desinformação e medir uma 'taxa de conversão' de usuários que se engajam com seu conteúdo e se afastam da 'bolha de informação' do canal de mídia social. Usar bots para amplificar e dar 'upvote' no conteúdo viciante.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00087",
+          "name": "Make more noise than the disinformation",
+          "type": "Defesa",
+          "cost": 2,
+          "power": 10,
+          "description": "",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00091",
+          "name": "Honeypot social community",
+          "type": "Defesa",
+          "cost": 3,
+          "power": 14,
+          "description": "Criar 'honeypots', por exemplo, comunidades, em redes que provavelmente serão usadas para desinformação.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00094",
+          "name": "Force full disclosure on corporate sponsor of research",
+          "type": "Defesa",
+          "cost": 3,
+          "power": 13,
+          "description": "Ação de responsabilização: garantir que a pesquisa seja publicada com suas fontes de financiamento.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00106",
+          "name": "Click-bait centrist content",
+          "type": "Defesa",
+          "cost": 3,
+          "power": 12,
+          "description": "Criar conteúdo centrista emotivo que obtenha mais cliques.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00107",
+          "name": "Content moderation",
+          "type": "Defesa",
+          "cost": 3,
+          "power": 14,
+          "description": "Inclui remoções de conteúdo de mídias sociais, por exemplo, remoções de conteúdo do Facebook ou Twitter.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00142",
+          "name": "Platform adds warning label and decision point when sharing content",
+          "type": "Defesa",
+          "cost": 5,
+          "power": 25,
+          "description": "Inclui 'isto foi refutado: você quer encaminhar?'. Inclui pop-up 'Ei, esta história é antiga' ao enviar mensagem com URL antigo - isso pressupõe que esta técnica se baseia em visitas a um encurtador de URL ou a um site de notícias capturado que pode publicar uma mensagem de nossa escolha. Inclui 'marcar clickbait visualmente'.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00165",
+          "name": "Ensure integrity of official documents",
+          "type": "Defesa",
+          "cost": 3,
+          "power": 14,
+          "description": "Por exemplo, para documentos legais vazados, usar moções judiciais para limitar futuras ações de descoberta.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00202",
+          "name": "Set data 'honeytraps'",
+          "type": "Defesa",
+          "cost": 3,
+          "power": 13,
+          "description": "Criar 'honeypots' de dados em conteúdo que provavelmente será acessado para desinformação.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "C00219",
+          "name": "Add metadata to content that’s out of the control of disinformation creators",
+          "type": "Defesa",
+          "cost": 3,
+          "power": 14,
+          "description": "Esteganografia. Adicionar data, assinaturas, etc., para impedir o problema de re-rotulagem de fotos, etc.",
+          "parent_tactic": "TA06"
+        },
+        {
+          "id": "T0029",
+          "name": "Online polls",
+          "type": "Ataque",
+          "cost": 4,
+          "power": -18,
+          "description": "Criar enquetes online falsas, ou manipular enquetes online existentes. Tática de coleta de dados para visar aqueles que se engajam, e potencialmente suas redes de amigos/seguidores também.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0043",
+          "name": "Chat apps",
+          "type": "Ataque",
+          "cost": 5,
+          "power": -23,
+          "description": "Mensagens diretas via aplicativo de chat é um método de entrega crescente. Essas mensagens são muitas vezes automatizadas e novos métodos de entrega e armazenamento as tornam anônimas, virais e efêmeras. Este é um espaço difícil de monitorar, mas também um espaço difícil de construir aclamação ou notoriedade.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0043.001",
+          "name": "Use Encrypted Chat Apps",
+          "type": "Ataque",
+          "cost": 3,
+          "power": -12,
+          "description": "Exemplos incluem Signal, WhatsApp, Discord, Wire, etc.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0043.002",
+          "name": "Use Unencrypted Chats Apps",
+          "type": "Ataque",
+          "cost": 3,
+          "power": -11,
+          "description": "Exemplos incluem SMS, etc.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0103",
+          "name": "Livestream",
+          "type": "Ataque",
+          "cost": 4,
+          "power": -16,
+          "description": "Uma transmissão ao vivo refere-se a uma capacidade de transmissão online que permite a comunicação em tempo real para redes fechadas ou abertas.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0103.001",
+          "name": "Video Livestream",
+          "type": "Ataque",
+          "cost": 4,
+          "power": -16,
+          "description": "Uma transmissão de vídeo ao vivo refere-se a uma capacidade de transmissão de vídeo online que permite a comunicação em tempo real para redes fechadas ou abertas.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0103.002",
+          "name": "Audio Livestream",
+          "type": "Ataque",
+          "cost": 4,
+          "power": -16,
+          "description": "Uma transmissão de áudio ao vivo refere-se a uma capacidade de transmissão de áudio online que permite a comunicação em tempo real para redes fechadas ou abertas.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0104",
+          "name": "Social Networks",
+          "type": "Ataque",
+          "cost": 4,
+          "power": -19,
+          "description": "As mídias sociais são canais digitais interativos que facilitam a criação e o compartilhamento de informações, ideias, interesses e outras formas de expressão através de comunidades e redes virtuais.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0104.001",
+          "name": "Mainstream Social Networks",
+          "type": "Ataque",
+          "cost": 3,
+          "power": -12,
+          "description": "Exemplos incluem Facebook, Twitter, LinkedIn, etc.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0104.002",
+          "name": "Dating Apps",
+          "type": "Ataque",
+          "cost": 4,
+          "power": -20,
+          "description": "Uma transmissão de vídeo ao vivo refere-se a uma capacidade de transmissão de vídeo online que permite a comunicação em tempo real para redes fechadas ou abertas. Exemplos incluem Facebook Live, Instagram, Youtube, Tik Tok e Twitter.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0104.003",
+          "name": "Private/Closed Social Networks",
+          "type": "Ataque",
+          "cost": 4,
+          "power": -18,
+          "description": "Uma transmissão de áudio ao vivo refere-se a uma capacidade de transmissão de áudio online que permite a comunicação em tempo real para redes fechadas ou abertas. Exemplos incluem Twitter Spaces.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0104.004",
+          "name": "Interest-Based Networks",
+          "type": "Ataque",
+          "cost": 3,
+          "power": -14,
+          "description": "Exemplos incluem redes menores e de nicho, incluindo Gettr, Truth Social, Parler, etc.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0104.005",
+          "name": "Use hashtags",
+          "type": "Ataque",
+          "cost": 3,
+          "power": -13,
+          "description": "Usar uma hashtag dedicada e existente para a campanha/incidente.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0104.006",
+          "name": "Create dedicated hashtag",
+          "type": "Ataque",
+          "cost": 3,
+          "power": -12,
+          "description": "Criar uma hashtag específica para a campanha/incidente.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0105",
+          "name": "Media Sharing Networks",
+          "type": "Ataque",
+          "cost": 4,
+          "power": -19,
+          "description": "Redes de compartilhamento de mídia referem-se a serviços cuja função principal é a hospedagem e o compartilhamento de formas específicas de mídia. Exemplos incluem Instagram, Snapchat, TikTok, Youtube, SoundCloud.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0105.001",
+          "name": "Photo Sharing",
+          "type": "Ataque",
+          "cost": 3,
+          "power": -12,
+          "description": "Exemplos incluem Instagram, Snapchat, Flickr, etc.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0105.002",
+          "name": "Video Sharing",
+          "type": "Ataque",
+          "cost": 3,
+          "power": -12,
+          "description": "Exemplos incluem Youtube, TikTok, ShareChat, Rumble, etc.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0105.003",
+          "name": "Audio sharing",
+          "type": "Ataque",
+          "cost": 3,
+          "power": -12,
+          "description": "Exemplos incluem aplicativos de podcasting, Soundcloud, etc.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0106",
+          "name": "Discussion Forums",
+          "type": "Ataque",
+          "cost": 4,
+          "power": -18,
+          "description": "Plataformas para encontrar, discutir e compartilhar informações e opiniões. Exemplos incluem Reddit, Quora, Digg, fóruns de mensagens, fóruns de discussão baseados em interesses, etc.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0106.001",
+          "name": "Anonymous Message Boards",
+          "type": "Ataque",
+          "cost": 3,
+          "power": -11,
+          "description": "Exemplos incluem os Chans.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0107",
+          "name": "Bookmarking and Content Curation",
+          "type": "Ataque",
+          "cost": 3,
+          "power": -15,
+          "description": "Plataformas para pesquisar, compartilhar e curar conteúdo e mídia. Exemplos incluem Pinterest, Flipboard, etc.",
+          "parent_tactic": "TA07"
+        },
+        {
+          "id": "T0108",
+          "name": "Blogging and Publishing Networks",
+          "type": "Ataque",
+          "cost": 3,
+          "power": -13,
+          "description": "Exemplos incluem WordPress, Blogger, Weebly, Tumblr, Medium, etc.",
+          "parent_tactic": "TA07"
+        },
+          {
+            "id": "T0109",
+            "name": "Consumer Review Networks",
+            "type": "Ataque",
+            "cost": 4,
+            "power": -18,
+            "description": "Plataformas para encontrar, avaliar e compartilhar informações sobre marcas, produtos, serviços, restaurantes, destinos de viagem, etc. Exemplos incluem Yelp, TripAdvisor, etc.",
+            "parent_tactic": "TA07"
+          },
+          {
+            "id": "T0110",
+            "name": "Formal Diplomatic Channels",
+            "type": "Ataque",
+            "cost": 5,
+            "power": -25,
+            "description": "Aproveitar canais diplomáticos formais, tradicionais, para se comunicar com governos estrangeiros (documentos escritos, reuniões, cúpulas, visitas diplomáticas, etc). Este tipo de diplomacia é conduzido por diplomatas de uma nação com diplomatas e outros funcionários de outra nação ou organização internacional.",
+            "parent_tactic": "TA07"
+          },
+          {
+            "id": "T0111",
+            "name": "Traditional Media",
+            "type": "Ataque",
+            "cost": 3,
+            "power": -12,
+            "description": "Exemplos incluem TV, Jornal, Rádio, etc.",
+            "parent_tactic": "TA07"
+          },
+          {
+            "id": "T0111.001",
+            "name": "TV",
+            "type": "Ataque",
+            "cost": 2,
+            "power": -10,
+            "description": "TV",
+            "parent_tactic": "TA07"
+          },
+          {
+            "id": "T0111.002",
+            "name": "Newspaper",
+            "type": "Ataque",
+            "cost": 2,
+            "power": -10,
+            "description": "Jornal",
+            "parent_tactic": "TA07"
+          },
+          {
+            "id": "T0111.003",
+            "name": "Radio",
+            "type": "Ataque",
+            "cost": 2,
+            "power": -10,
+            "description": "Rádio",
+            "parent_tactic": "TA07"
+          },
+          {
+            "id": "T0112",
+            "name": "Email",
+            "type": "Ataque",
+            "cost": 4,
+            "power": -16,
+            "description": "Entregar conteúdo e narrativas via e-mail. Isso pode incluir o uso de gerenciamento de listas ou mensagens direcionadas individualmente de alto valor.",
+            "parent_tactic": "TA07"
+          },
+          {
+            "id": "C00090",
+            "name": "Fake engagement system",
+            "type": "Defesa",
+            "cost": 4,
+            "power": 16,
+            "description": "Criar 'honeypots' (iscas) para que os criadores de desinformação se engajem, e reduzir os recursos que eles têm disponíveis para campanhas de desinformação.",
+            "parent_tactic": "TA07"
+          },
+          {
+            "id": "C00097",
+            "name": "Require use of verified identities to contribute to poll or comment",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 14,
+            "description": "Reduzir a inundação de enquetes, aceitando comentários ou votos apenas de contas verificadas.",
+            "parent_tactic": "TA07"
+          },
+          {
+            "id": "C00098",
+            "name": "Revocation of allowlisted or \"verified\" status",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 13,
+            "description": "Remover selos de verificação, etc., de contas conhecidas de desinformação.",
+            "parent_tactic": "TA07"
+          },
+          {
+            "id": "C00099",
+            "name": "Strengthen verification methods",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 13,
+            "description": "Melhorar os métodos de verificação de conteúdo disponíveis para grupos, indivíduos, etc.",
+            "parent_tactic": "TA07"
+          },
+          {
+            "id": "C00101",
+            "name": "Create friction by rate-limiting engagement",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 14,
+            "description": "Criar atrito para os participantes. Inclui dificultar a votação repetida e limitar o número de encaminhamentos.",
+            "parent_tactic": "TA07"
+          },
+          {
+            "id": "C00103",
+            "name": "Create a bot that engages / distract trolls",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 14,
+            "description": "Esta é uma medida reativa, não ativa (honeypots são ativos). É uma medida controlada pela plataforma.",
+            "parent_tactic": "TA07"
+          },
+          {
+            "id": "C00105",
+            "name": "Buy more advertising than misinformation creators",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 14,
+            "description": "Mudar a influência e os algoritmos publicando mais anúncios em espaços do que os criadores de desinformação.",
+            "parent_tactic": "TA07"
+          },
+          {
+            "id": "C00195",
+            "name": "Redirect searches away from disinformation or extremist content",
+            "type": "Defesa",
+            "cost": 5,
+            "power": 21,
+            "description": "Usar o Google AdWords para identificar instâncias em que as pessoas pesquisam no Google sobre histórias específicas de notícias falsas ou temas de propaganda. Inclui Monetizar o SEO centrista, subsidiando a diferença de cliques maiores em direção a conteúdo extremista.",
+            "parent_tactic": "TA07"
+          },
+          {
+            "id": "T0020",
+            "name": "Trial content",
+            "type": "Ataque",
+            "cost": 4,
+            "power": -18,
+            "description": "Testar iterativamente o desempenho do incidente (mensagens, conteúdo, etc.), por exemplo, teste A/B de métricas de engajamento de manchete/conteúdo; taxas de conversão de site e/ou campanha de financiamento.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "T0039",
+            "name": "Bait legitimate influencers",
+            "type": "Ataque",
+            "cost": 11,
+            "power": -54,
+            "description": "A credibilidade em um ambiente de mídia social é muitas vezes uma função do tamanho da rede de um usuário. Ao visar pessoas e organizações de alta influência com narrativas e conteúdo projetados para apelar a seus impulsos emocionais ou ideológicos, as campanhas de influência podem adicionar credibilidade percebida às suas mensagens.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "T0042",
+            "name": "Seed Kernel of truth",
+            "type": "Ataque",
+            "cost": 11,
+            "power": -52,
+            "description": "Envolver mentiras ou contexto/fatos alterados em torno de verdades. As campanhas de influência buscam minar uma narrativa comum ou promover uma narrativa preferida pelo invasor. Quando as mensagens usam relatos factuais para promover esses ajustes, é menos provável que sejam descartadas de imediato.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "T0044",
+            "name": "Seed distortions",
+            "type": "Ataque",
+            "cost": 4,
+            "power": -16,
+            "description": "Tentar uma grande variedade de mensagens nas primeiras horas em torno de um incidente ou evento, para dar um relato ou impressão enganosa.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "T0045",
+            "name": "Use fake experts",
+            "type": "Ataque",
+            "cost": 4,
+            "power": -20,
+            "description": "Usar os falsos especialistas que foram criados durante a fase 'Estabelecer Legitimidade'. Pseudo-especialistas são ativos descartáveis que muitas vezes aparecem uma vez e depois desaparecem. Dão 'credibilidade' à desinformação. Aproveitam-se do viés de credencial.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "T0046",
+            "name": "Use Search Engine Optimization",
+            "type": "Ataque",
+            "cost": 4,
+            "power": -20,
+            "description": "Manipular métricas de engajamento de conteúdo (ex: Reddit e Twitter) para influenciar/impactar os resultados de busca de notícias (ex: Google), também eleva manchetes da RT e Sputnik nos e-mails de alerta de notícias do Google. Também conhecido como 'Black-hat SEO'.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "T0113",
+            "name": "Employ Commercial Analytic Firms",
+            "type": "Ataque",
+            "cost": 6,
+            "power": -28,
+            "description": "Empresas de análise comercial coletam dados sobre as atividades do público-alvo e avaliam os dados para detectar tendências, como conteúdo que recebe altas taxas de cliques. Uma operação de influência pode empregar essas empresas para facilitar a coleta externa sobre seu público-alvo, complicando os esforços de atribuição e adaptando melhor o conteúdo às preferências do público.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "C00100",
+            "name": "Hashtag jacking",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 13,
+            "description": "Postar grandes volumes de conteúdo não relacionado em hashtags de desinformação conhecidas.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "C00112",
+            "name": "\"Prove they are not an op!\"",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 14,
+            "description": "Desafiar os criadores de desinformação a provar que não são uma operação de informação.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "C00113",
+            "name": "Debunk and defuse a fake expert / credentials.",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 14,
+            "description": "Desmascarar falsos especialistas, suas credenciais e, potencialmente, também a qualidade de sua audiência.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "C00114",
+            "name": "Don't engage with payloads",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 11,
+            "description": "Parar de repassar desinformação.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "C00115",
+            "name": "Expose actor and intentions",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 12,
+            "description": "Desmascarar criadores e divulgadores de desinformação.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "C00116",
+            "name": "Provide proof of involvement",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 14,
+            "description": "Construir e publicar informações sobre o envolvimento de grupos, etc., em incidentes de desinformação.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "C00117",
+            "name": "Downgrade / de-amplify so message is seen by fewer people",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 11,
+            "description": "Rotular e promover o combate à desinformação.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "C00118",
+            "name": "Repurpose images with new text",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 13,
+            "description": "Adicionar texto de contramensagem a imagens usadas em incidentes de desinformação.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "C00119",
+            "name": "Engage payload and debunk.",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 12,
+            "description": "Desmascarar o conteúdo de desinformação. Fornecer link para os fatos.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "C00120",
+            "name": "Open dialogue about design of platforms to produce different outcomes",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 13,
+            "description": "Redesenhar plataformas e algoritmos para reduzir a eficácia da desinformação.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "C00121",
+            "name": "Tool transparency and literacy for channels people follow.",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 14,
+            "description": "Tornar os algoritmos nas plataformas explicáveis e visíveis para as pessoas que usam essas plataformas.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "C00136",
+            "name": "Microtarget most likely targets then send them countermessages",
+            "type": "Defesa",
+            "cost": 4,
+            "power": 16,
+            "description": "Encontrar comunidades com maior probabilidade de serem alvo de campanhas de desinformação e enviar-lhes contramensagens ou indicações de fontes de informação.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "C00154",
+            "name": "Ask media not to report false information",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 15,
+            "description": "Treinar a mídia para identificar e responder à desinformação, e pedir que não publiquem ou transmitam a desinformação que encontrarem.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "C00184",
+            "name": "Media exposure",
+            "type": "Defesa",
+            "cost": 3,
+            "power": 12,
+            "description": "Destacar atividades e atores de desinformação na mídia.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "C00188",
+            "name": "Newsroom/Journalist training to counter influence moves",
+            "type": "Defesa",
+            "cost": 5,
+            "power": 21,
+            "description": "Inclui influência de SEO. Inclui a promoção de um 'padrão mais elevado de jornalismo': treinamento de jornalismo 'seria útil, especialmente para a comunidade online'. Inclui Fortalecer a mídia local: Melhorar a eficácia dos veículos de mídia locais.",
+            "parent_tactic": "TA08"
+          },
+          {
+            "id": "T0114",
+            "name": "Deliver Ads",
+            "type": "Ataque",
+            "cost": 3,
+            "power": -13,
+            "description": "Entregar conteúdo através de qualquer forma de mídia paga ou publicidade.",
+            "parent_tactic": "TA09"
+          },
+          {
+            "id": "T0114.001",
+            "name": "Social media",
+            "type": "Ataque",
+            "cost": 2,
+            "power": -10,
+            "description": "Mídia Social",
+            "parent_tactic": "TA09"
+          },
+          {
+            "id": "T0114.002",
+            "name": "Traditional Media",
+            "type": "Ataque",
+            "cost": 3,
+            "power": -12,
+            "description": "Exemplos incluem TV, Rádio, Jornal, outdoors.",
+            "parent_tactic": "TA09"
+          },
+          {
+            "id": "T0115",
+            "name": "Post Content",
+            "type": "Ataque",
+            "cost": 3,
+            "power": -14,
+            "description": "Entregar conteúdo postando através de mídia própria (ativos que o operador controla).",
+            "parent_tactic": "TA09"
+          },
+          {
+            "id": "T0115.001",
+            "name": "Share Memes",
+            "type": "Ataque",
+            "cost": 7,
+            "power": -33,
+            "description": "Memes são um dos tipos de artefato mais importantes em toda a propaganda computacional. Eles unem referência e comentário; imagem e narrativa; emoção e mensagem. Os memes são uma ferramenta poderosa e o coração das campanhas de influência modernas.",
+            "parent_tactic": "TA09"
+          },
+          {
+            "id": "T0115.002",
+            "name": "Post Violative Content to Provoke Takedown and Backlash",
+            "type": "Ataque",
+            "cost": 3,
+            "power": -12,
+            "description": "Postar Conteúdo Inapropriado para Provocar Remoção e Reação Negativa.",
+            "parent_tactic": "TA09"
+          },
+            {
+              "id": "T0109",
+              "name": "Consumer Review Networks",
+              "type": "Ataque",
+              "cost": 4,
+              "power": -18,
+              "description": "Plataformas para encontrar, avaliar e compartilhar informações sobre marcas, produtos, serviços, restaurantes, destinos de viagem, etc. Exemplos incluem Yelp, TripAdvisor, etc.",
+              "parent_tactic": "TA07"
+            },
+            {
+              "id": "T0110",
+              "name": "Formal Diplomatic Channels",
+              "type": "Ataque",
+              "cost": 5,
+              "power": -25,
+              "description": "Aproveitar canais diplomáticos formais, tradicionais, para se comunicar com governos estrangeiros (documentos escritos, reuniões, cúpulas, visitas diplomáticas, etc). Este tipo de diplomacia é conduzido por diplomatas de uma nação com diplomatas e outros funcionários de outra nação ou organização internacional.",
+              "parent_tactic": "TA07"
+            },
+            {
+              "id": "T0111",
+              "name": "Traditional Media",
+              "type": "Ataque",
+              "cost": 3,
+              "power": -12,
+              "description": "Exemplos incluem TV, Jornal, Rádio, etc.",
+              "parent_tactic": "TA07"
+            },
+            {
+              "id": "T0111.001",
+              "name": "TV",
+              "type": "Ataque",
+              "cost": 2,
+              "power": -10,
+              "description": "TV",
+              "parent_tactic": "TA07"
+            },
+            {
+              "id": "T0111.002",
+              "name": "Newspaper",
+              "type": "Ataque",
+              "cost": 2,
+              "power": -10,
+              "description": "Jornal",
+              "parent_tactic": "TA07"
+            },
+            {
+              "id": "T0111.003",
+              "name": "Radio",
+              "type": "Ataque",
+              "cost": 2,
+              "power": -10,
+              "description": "Rádio",
+              "parent_tactic": "TA07"
+            },
+            {
+              "id": "T0112",
+              "name": "Email",
+              "type": "Ataque",
+              "cost": 4,
+              "power": -16,
+              "description": "Entregar conteúdo e narrativas via e-mail. Isso pode incluir o uso de gerenciamento de listas ou mensagens direcionadas individualmente de alto valor.",
+              "parent_tactic": "TA07"
+            },
+            {
+              "id": "C00090",
+              "name": "Fake engagement system",
+              "type": "Defesa",
+              "cost": 4,
+              "power": 16,
+              "description": "Criar 'honeypots' (iscas) para que os criadores de desinformação se engajem, e reduzir os recursos que eles têm disponíveis para campanhas de desinformação.",
+              "parent_tactic": "TA07"
+            },
+            {
+              "id": "C00097",
+              "name": "Require use of verified identities to contribute to poll or comment",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 14,
+              "description": "Reduzir a inundação de enquetes, aceitando comentários ou votos apenas de contas verificadas.",
+              "parent_tactic": "TA07"
+            },
+            {
+              "id": "C00098",
+              "name": "Revocation of allowlisted or \"verified\" status",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 13,
+              "description": "Remover selos de verificação, etc., de contas conhecidas de desinformação.",
+              "parent_tactic": "TA07"
+            },
+            {
+              "id": "C00099",
+              "name": "Strengthen verification methods",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 13,
+              "description": "Melhorar os métodos de verificação de conteúdo disponíveis para grupos, indivíduos, etc.",
+              "parent_tactic": "TA07"
+            },
+            {
+              "id": "C00101",
+              "name": "Create friction by rate-limiting engagement",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 14,
+              "description": "Criar atrito para os participantes. Inclui dificultar a votação repetida e limitar o número de encaminhamentos.",
+              "parent_tactic": "TA07"
+            },
+            {
+              "id": "C00103",
+              "name": "Create a bot that engages / distract trolls",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 14,
+              "description": "Esta é uma medida reativa, não ativa (honeypots são ativos). É uma medida controlada pela plataforma.",
+              "parent_tactic": "TA07"
+            },
+            {
+              "id": "C00105",
+              "name": "Buy more advertising than misinformation creators",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 14,
+              "description": "Mudar a influência e os algoritmos publicando mais anúncios em espaços do que os criadores de desinformação.",
+              "parent_tactic": "TA07"
+            },
+            {
+              "id": "C00195",
+              "name": "Redirect searches away from disinformation or extremist content",
+              "type": "Defesa",
+              "cost": 5,
+              "power": 21,
+              "description": "Usar o Google AdWords para identificar instâncias em que as pessoas pesquisam no Google sobre histórias específicas de notícias falsas ou temas de propaganda. Inclui Monetizar o SEO centrista, subsidiando a diferença de cliques maiores em direção a conteúdo extremista.",
+              "parent_tactic": "TA07"
+            },
+            {
+              "id": "T0020",
+              "name": "Trial content",
+              "type": "Ataque",
+              "cost": 4,
+              "power": -18,
+              "description": "Testar iterativamente o desempenho do incidente (mensagens, conteúdo, etc.), por exemplo, teste A/B de métricas de engajamento de manchete/conteúdo; taxas de conversão de site e/ou campanha de financiamento.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "T0039",
+              "name": "Bait legitimate influencers",
+              "type": "Ataque",
+              "cost": 11,
+              "power": -54,
+              "description": "A credibilidade em um ambiente de mídia social é muitas vezes uma função do tamanho da rede de um usuário. Ao visar pessoas e organizações de alta influência com narrativas e conteúdo projetados para apelar a seus impulsos emocionais ou ideológicos, as campanhas de influência podem adicionar credibilidade percebida às suas mensagens.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "T0042",
+              "name": "Seed Kernel of truth",
+              "type": "Ataque",
+              "cost": 11,
+              "power": -52,
+              "description": "Envolver mentiras ou contexto/fatos alterados em torno de verdades. As campanhas de influência buscam minar uma narrativa comum ou promover uma narrativa preferida pelo invasor. Quando as mensagens usam relatos factuais para promover esses ajustes, é menos provável que sejam descartadas de imediato.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "T0044",
+              "name": "Seed distortions",
+              "type": "Ataque",
+              "cost": 4,
+              "power": -16,
+              "description": "Tentar uma grande variedade de mensagens nas primeiras horas em torno de um incidente ou evento, para dar um relato ou impressão enganosa.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "T0045",
+              "name": "Use fake experts",
+              "type": "Ataque",
+              "cost": 4,
+              "power": -20,
+              "description": "Usar os falsos especialistas que foram criados durante a fase 'Estabelecer Legitimidade'. Pseudo-especialistas são ativos descartáveis que muitas vezes aparecem uma vez e depois desaparecem. Dão 'credibilidade' à desinformação. Aproveitam-se do viés de credencial.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "T0046",
+              "name": "Use Search Engine Optimization",
+              "type": "Ataque",
+              "cost": 4,
+              "power": -20,
+              "description": "Manipular métricas de engajamento de conteúdo (ex: Reddit e Twitter) para influenciar/impactar os resultados de busca de notícias (ex: Google), também eleva manchetes da RT e Sputnik nos e-mails de alerta de notícias do Google. Também conhecido como 'Black-hat SEO'.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "T0113",
+              "name": "Employ Commercial Analytic Firms",
+              "type": "Ataque",
+              "cost": 6,
+              "power": -28,
+              "description": "Empresas de análise comercial coletam dados sobre as atividades do público-alvo e avaliam os dados para detectar tendências, como conteúdo que recebe altas taxas de cliques. Uma operação de influência pode empregar essas empresas para facilitar a coleta externa sobre seu público-alvo, complicando os esforços de atribuição e adaptando melhor o conteúdo às preferências do público.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "C00100",
+              "name": "Hashtag jacking",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 13,
+              "description": "Postar grandes volumes de conteúdo não relacionado em hashtags de desinformação conhecidas.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "C00112",
+              "name": "\"Prove they are not an op!\"",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 14,
+              "description": "Desafiar os criadores de desinformação a provar que não são uma operação de informação.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "C00113",
+              "name": "Debunk and defuse a fake expert / credentials.",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 14,
+              "description": "Desmascarar falsos especialistas, suas credenciais e, potencialmente, também a qualidade de sua audiência.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "C00114",
+              "name": "Don't engage with payloads",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 11,
+              "description": "Parar de repassar desinformação.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "C00115",
+              "name": "Expose actor and intentions",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 12,
+              "description": "Desmascarar criadores e divulgadores de desinformação.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "C00116",
+              "name": "Provide proof of involvement",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 14,
+              "description": "Construir e publicar informações sobre o envolvimento de grupos, etc., em incidentes de desinformação.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "C00117",
+              "name": "Downgrade / de-amplify so message is seen by fewer people",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 11,
+              "description": "Rotular e promover o combate à desinformação.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "C00118",
+              "name": "Repurpose images with new text",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 13,
+              "description": "Adicionar texto de contramensagem a imagens usadas em incidentes de desinformação.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "C00119",
+              "name": "Engage payload and debunk.",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 12,
+              "description": "Desmascarar o conteúdo de desinformação. Fornecer link para os fatos.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "C00120",
+              "name": "Open dialogue about design of platforms to produce different outcomes",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 13,
+              "description": "Redesenhar plataformas e algoritmos para reduzir a eficácia da desinformação.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "C00121",
+              "name": "Tool transparency and literacy for channels people follow.",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 14,
+              "description": "Tornar os algoritmos nas plataformas explicáveis e visíveis para as pessoas que usam essas plataformas.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "C00136",
+              "name": "Microtarget most likely targets then send them countermessages",
+              "type": "Defesa",
+              "cost": 4,
+              "power": 16,
+              "description": "Encontrar comunidades com maior probabilidade de serem alvo de campanhas de desinformação e enviar-lhes contramensagens ou indicações de fontes de informação.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "C00154",
+              "name": "Ask media not to report false information",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 15,
+              "description": "Treinar a mídia para identificar e responder à desinformação, e pedir que não publiquem ou transmitam a desinformação que encontrarem.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "C00184",
+              "name": "Media exposure",
+              "type": "Defesa",
+              "cost": 3,
+              "power": 12,
+              "description": "Destacar atividades e atores de desinformação na mídia.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "C00188",
+              "name": "Newsroom/Journalist training to counter influence moves",
+              "type": "Defesa",
+              "cost": 5,
+              "power": 21,
+              "description": "Inclui influência de SEO. Inclui a promoção de um 'padrão mais elevado de jornalismo': treinamento de jornalismo 'seria útil, especialmente para a comunidade online'. Inclui Fortalecer a mídia local: Melhorar a eficácia dos veículos de mídia locais.",
+              "parent_tactic": "TA08"
+            },
+            {
+              "id": "T0114",
+              "name": "Deliver Ads",
+              "type": "Ataque",
+              "cost": 3,
+              "power": -13,
+              "description": "Entregar conteúdo através de qualquer forma de mídia paga ou publicidade.",
+              "parent_tactic": "TA09"
+            },
+            {
+              "id": "T0114.001",
+              "name": "Social media",
+              "type": "Ataque",
+              "cost": 2,
+              "power": -10,
+              "description": "Mídia Social",
+              "parent_tactic": "TA09"
+            },
+            {
+              "id": "T0114.002",
+              "name": "Traditional Media",
+              "type": "Ataque",
+              "cost": 3,
+              "power": -12,
+              "description": "Exemplos incluem TV, Rádio, Jornal, outdoors.",
+              "parent_tactic": "TA09"
+            },
+            {
+              "id": "T0115",
+              "name": "Post Content",
+              "type": "Ataque",
+              "cost": 3,
+              "power": -14,
+              "description": "Entregar conteúdo postando através de mídia própria (ativos que o operador controla).",
+              "parent_tactic": "TA09"
+            },
+            {
+              "id": "T0115.001",
+              "name": "Share Memes",
+              "type": "Ataque",
+              "cost": 7,
+              "power": -33,
+              "description": "Memes são um dos tipos de artefato mais importantes em toda a propaganda computacional. Eles unem referência e comentário; imagem e narrativa; emoção e mensagem. Os memes são uma ferramenta poderosa e o coração das campanhas de influência modernas.",
+              "parent_tactic": "TA09"
+            },
+            {
+              "id": "T0115.002",
+              "name": "Post Violative Content to Provoke Takedown and Backlash",
+              "type": "Ataque",
+              "cost": 3,
+              "power": -12,
+              "description": "Postar Conteúdo Inapropriado para Provocar Remoção e Reação Negativa.",
+              "parent_tactic": "TA09"
+            },
+              {
+                "id": "T0082",
+                "name": "Develop New Narratives",
+                "type": "Ataque",
+                "cost": 6,
+                "power": -27,
+                "description": "Os atores podem desenvolver novas narrativas para promover objetivos estratégicos ou táticos, especialmente quando as narrativas existentes não se alinham adequadamente com as metas da campanha. Novas narrativas fornecem mais controle na elaboração da mensagem para alcançar objetivos específicos. No entanto, podem exigir mais esforço para disseminar do que adaptar ou adotar narrativas existentes.",
+                "parent_tactic": "TA14"
+              },
+              {
+                "id": "T0083",
+                "name": "Integrate Target Audience Vulnerabilities into Narrative",
+                "type": "Ataque",
+                "cost": 7,
+                "power": -31,
+                "description": "Uma operação de influência pode procurar explorar as fraquezas, medos e inimigos preexistentes do público-alvo para integração nas narrativas e na estratégia geral da operação. Integrar vulnerabilidades existentes conserva recursos, explorando áreas já fracas do ambiente de informação do alvo, em vez de forçar a operação a criar novas vulnerabilidades.",
+                "parent_tactic": "TA14"
+              },
+              {
+                "id": "T0007",
+                "name": "Create Inauthentic Social Media Pages and Groups",
+                "type": "Ataque",
+                "cost": 7,
+                "power": -32,
+                "description": "Criar ativos chave de engenharia social necessários para amplificar conteúdo, manipular algoritmos, enganar o público e/ou alvos específicos de incidentes/campanhas. A propaganda computacional depende substancialmente de percepções falsas de credibilidade e aceitação. Ao criar usuários e grupos falsos, os invasores podem garantir que suas mensagens venham de fontes confiáveis e pareçam mais amplamente adotadas do que realmente são.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0010",
+                "name": "Cultivate ignorant agents",
+                "type": "Ataque",
+                "cost": 11,
+                "power": -53,
+                "description": "Cultivar propagandistas para uma causa, cujos objetivos não são totalmente compreendidos, e que são usados cinicamente pelos líderes da causa. Atores independentes usam mídias sociais e sites especializados para reforçar e espalhar mensagens. Suas redes são infiltradas por organizações de desinformação da mídia estatal para amplificar as estratégias de desinformação do estado. Também conhecidos como 'idiotas úteis' ou 'agentes involuntários'.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0013",
+                "name": "Create inauthentic websites",
+                "type": "Ataque",
+                "cost": 4,
+                "power": -18,
+                "description": "Criar ativos de mídia para apoiar organizações não autênticas (ex: think tanks), pessoas (ex: especialistas) e/ou servir como sites para distribuir malware/lançar operações de phishing.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0014",
+                "name": "Prepare fundraising campaigns",
+                "type": "Ataque",
+                "cost": 8,
+                "power": -37,
+                "description": "Campanhas de arrecadação de fundos referem-se ao esforço sistemático de uma operação de influência para buscar apoio financeiro para uma causa, usando atividades online que promovem os canais de informação da operação enquanto arrecadam lucro. Uma operação pode usar suas campanhas de arrecadação de fundos preparadas anteriormente para promover mensagens enquanto levanta dinheiro.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0014.001",
+                "name": "Raise funds from malign actors",
+                "type": "Ataque",
+                "cost": 4,
+                "power": -17,
+                "description": "A arrecadação de fundos de atores malignos pode incluir contribuições de agentes estrangeiros, intermediários, empresas de fachada, grupos de 'dinheiro sujo', etc.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0014.002",
+                "name": "Raise funds from ignorant agents",
+                "type": "Ataque",
+                "cost": 4,
+                "power": -16,
+                "description": "A arrecadação de fundos de agentes ignorantes pode incluir golpes, doações destinadas a um propósito declarado, mas depois usadas para outro, etc.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0065",
+                "name": "Prepare Physical Broadcast Capabilities",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -13,
+                "description": "Criar ou cooptar capacidades de transmissão (ex: TV, rádio, etc.).",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0090",
+                "name": "Create Inauthentic Accounts",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -15,
+                "description": "Contas não autênticas incluem contas de bot, contas cyborg, contas sockpuppet e contas anônimas.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0090.001",
+                "name": "Create Anonymous Accounts",
+                "type": "Ataque",
+                "cost": 5,
+                "power": -21,
+                "description": "Contas anônimas referem-se a usuários que acessam recursos de rede sem fornecer um nome de usuário ou senha. Uma operação de influência pode usar contas anônimas para espalhar conteúdo sem atribuição direta à operação.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0090.002",
+                "name": "Create Cyborg Accounts",
+                "type": "Ataque",
+                "cost": 8,
+                "power": -36,
+                "description": "Contas cyborg referem-se a contas de mídia social parcialmente operadas por humanos e parcialmente automatizadas. Elas agem principalmente como bots, mas um operador humano assume o controle periodicamente para interagir com usuários reais, aumentando a legitimidade aparente da conta.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0090.003",
+                "name": "Create Bot Accounts",
+                "type": "Ataque",
+                "cost": 13,
+                "power": -65,
+                "description": "Bots são usuários autônomos da internet que interagem imitando o comportamento humano. Uma operação de influência pode usar bots para aumentar sua exposição e promover artificialmente seu conteúdo pela internet sem dedicar tempo ou recursos humanos adicionais. Bots amplificadores promovem conteúdo através de repostagens, compartilhamentos e curtidas.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0090.004",
+                "name": "Create Sockpuppet Accounts",
+                "type": "Ataque",
+                "cost": 6,
+                "power": -30,
+                "description": "Contas 'sockpuppet' são contas falsificadas que promovem o material da própria operação de influência ou atacam críticos online. Contas 'sockpuppet' ajudam a legitimar as narrativas da operação, fornecendo uma aparência de apoio externo para o material e desacreditando os oponentes.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0091",
+                "name": "Recruit malign actors",
+                "type": "Ataque",
+                "cost": 4,
+                "power": -16,
+                "description": "Os operadores recrutam atores mal-intencionados pagando, recrutando ou exercendo controle sobre indivíduos, incluindo trolls, partidários e contratados.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0091.001",
+                "name": "Recruit Contractors",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -12,
+                "description": "Os operadores recrutam contratados pagos para apoiar a campanha.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0091.002",
+                "name": "Recruit Partisans",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -14,
+                "description": "Os operadores recrutam partidários (indivíduos alinhados ideologicamente) para apoiar a campanha.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0091.003",
+                "name": "Enlist Troll Accounts",
+                "type": "Ataque",
+                "cost": 10,
+                "power": -49,
+                "description": "Uma operação de influência pode contratar trolls, ou operadores humanos de contas falsas que visam provocar outros postando e amplificando conteúdo sobre questões controversas. Trolls podem servir para desacreditar a oposição de uma operação de influência ou chamar a atenção para a causa da operação através do debate.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0092",
+                "name": "Build Network",
+                "type": "Ataque",
+                "cost": 5,
+                "power": -23,
+                "description": "Os operadores constroem sua própria rede, criando links entre contas - autênticas ou não - para amplificar e promover narrativas e artefatos, e incentivar um maior crescimento de sua rede, bem como o compartilhamento e engajamento contínuos com o conteúdo operacional.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0092.001",
+                "name": "Create Organizations",
+                "type": "Ataque",
+                "cost": 5,
+                "power": -22,
+                "description": "Operações de influência podem estabelecer organizações com hierarquias, equipes e conteúdo legítimos ou falsificados para estruturar os ativos da operação, fornecer um senso de legitimidade à operação ou fornecer apoio institucional às atividades da operação.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0092.002",
+                "name": "Use Follow Trains",
+                "type": "Ataque",
+                "cost": 5,
+                "power": -23,
+                "description": "Um 'trem de seguidores' é um grupo de pessoas que se seguem em uma plataforma de mídia social, muitas vezes como uma forma de um indivíduo ou campanha aumentar seu número de seguidores. 'Trens de seguidores' podem violar os Termos de Serviço da plataforma. Eles também são conhecidos como grupos de 'sigo de volta'.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0092.003",
+                "name": "Create Community or Sub-group",
+                "type": "Ataque",
+                "cost": 4,
+                "power": -17,
+                "description": "Quando não há uma comunidade ou subgrupo existente que atenda aos objetivos de uma campanha, uma operação de influência pode procurar criar uma comunidade ou subgrupo.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0093",
+                "name": "Acquire/Recruit Network",
+                "type": "Ataque",
+                "cost": 4,
+                "power": -16,
+                "description": "Os operadores adquirem uma rede existente pagando, recrutando ou exercendo controle sobre os líderes da rede existente.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0093.001",
+                "name": "Fund Proxies",
+                "type": "Ataque",
+                "cost": 6,
+                "power": -29,
+                "description": "Uma operação de influência pode financiar 'proxies', ou entidades externas que trabalham para a operação. Uma operação pode recrutar/treinar usuários com simpatias existentes em relação às narrativas e/ou objetivos da operação como 'proxies'. O financiamento de 'proxies' serve a vários propósitos, incluindo: diversificar os locais da operação para complicar a atribuição e reduzir a carga de trabalho dos ativos diretos da operação.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0093.002",
+                "name": "Acquire Botnets",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -13,
+                "description": "Uma botnet é um grupo de bots que podem funcionar em coordenação uns com os outros.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0094",
+                "name": "Infiltrate Existing Networks",
+                "type": "Ataque",
+                "cost": 4,
+                "power": -19,
+                "description": "Os operadores inserem de forma enganosa ativos sociais em redes existentes como membros do grupo para influenciar os membros da rede e o ambiente de informação mais amplo que a rede impacta.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0094.001",
+                "name": "Identify susceptible targets in networks",
+                "type": "Ataque",
+                "cost": 4,
+                "power": -18,
+                "description": "Ao procurar se infiltrar em uma rede existente, uma operação de influência pode identificar indivíduos e grupos que possam ser suscetíveis a serem cooptados ou influenciados.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0094.002",
+                "name": "Utilize Butterfly Attacks",
+                "type": "Ataque",
+                "cost": 7,
+                "power": -33,
+                "description": "Ataques 'borboleta' ocorrem quando operadores fingem ser membros de um certo grupo social, geralmente um grupo que luta por representação. Uma operação de influência pode imitar um grupo para inserir declarações controversas no discurso, encorajar a disseminação do conteúdo da operação ou promover assédio entre os membros do grupo.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0095",
+                "name": "Develop Owned Media Assets",
+                "type": "Ataque",
+                "cost": 5,
+                "power": -25,
+                "description": "Um ativo de mídia própria refere-se a uma agência ou organização através da qual uma operação de influência pode criar, desenvolver e hospedar conteúdo e narrativas. Ativos de mídia própria incluem sites, blogs, páginas de mídia social, fóruns e outras plataformas que facilitam a criação e organização de conteúdo.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0096",
+                "name": "Leverage Content Farms",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -15,
+                "description": "Usar os serviços de provedores de conteúdo em larga escala para criar e amplificar artefatos de campanha em escala.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0096.001",
+                "name": "Create Content Farms",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -15,
+                "description": "Uma operação de influência pode criar uma organização para criar e amplificar artefatos de campanha em escala.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0096.002",
+                "name": "Outsource Content Creation to External Organizations",
+                "type": "Ataque",
+                "cost": 6,
+                "power": -30,
+                "description": "Uma operação de influência pode terceirizar a criação de conteúdo para empresas externas para evitar a atribuição, aumentar a taxa de criação de conteúdo ou melhorar a qualidade do conteúdo, ou seja, empregando uma organização que pode criar conteúdo no idioma nativo do público-alvo.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00034",
+                "name": "Create more friction at account creation",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 11,
+                "description": "Combate contas falsas.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00036",
+                "name": "Infiltrate the in-group to discredit leaders (divide)",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 14,
+                "description": "Todos estes seriam altamente afetados por infiltração ou falsas alegações de infiltração.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00040",
+                "name": "third party verification for people",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 11,
+                "description": "Combate falsos especialistas.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00042",
+                "name": "Address truth contained in narratives",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 14,
+                "description": "Focar e impulsionar as verdades nas narrativas de desinformação, removendo a desinformação delas.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00044",
+                "name": "Keep people from posting to social media immediately",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 15,
+                "description": "As plataformas podem introduzir atrito para retardar as atividades, forçar um pequeno atraso entre as postagens ou respostas às postagens.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00046",
+                "name": "Marginalise and discredit extremist groups",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 13,
+                "description": "Reduzir a credibilidade de grupos extremistas que postam desinformação.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00047",
+                "name": "Honeypot with coordinated inauthentics",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 15,
+                "description": "Inundar espaços de desinformação com conteúdo obviamente falso, para diluir as narrativas centrais de desinformação neles.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00048",
+                "name": "Name and Shame Influencers",
+                "type": "Defesa",
+                "cost": 10,
+                "power": 46,
+                "description": "Pense nos diferentes níveis: conta individual vs. patrocinada pelo estado. Inclui 'denunciá-los' e 'nomear e envergonhar'. Identificar contas de mídia social como fontes de propaganda pode ser útil para impedir a disseminação de sua mensagem para públicos que, de outra forma, as considerariam factuais.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00051",
+                "name": "Counter social engineering training",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 13,
+                "description": "Inclui treinamento anti-elicitação, educação para prevenção de phishing.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00052",
+                "name": "Infiltrate platforms",
+                "type": "Defesa",
+                "cost": 2,
+                "power": 10,
+                "description": "Detectar e degradar.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00053",
+                "name": "Delete old accounts / Remove unused social media accounts",
+                "type": "Defesa",
+                "cost": 4,
+                "power": 17,
+                "description": "Remover ou remover o acesso a contas antigas de mídia social, para reduzir o conjunto de contas disponíveis para tomada de controle, botnets, etc.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00056",
+                "name": "Encourage people to leave social media",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 13,
+                "description": "Incentivar as pessoas a deixarem as mídias sociais. Não esperamos que isso funcione.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00058",
+                "name": "Report crowdfunder as violator",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 13,
+                "description": "Combate o financiamento coletivo. Inclui 'Expor financiamento online como falso'.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00059",
+                "name": "Verification of project before posting fund requests",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 15,
+                "description": "Verificação por terceiros de projetos que postam campanhas de financiamento antes que essas campanhas possam ser postadas.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00062",
+                "name": "Free open library sources worldwide",
+                "type": "Defesa",
+                "cost": 4,
+                "power": 20,
+                "description": "Bibliotecas de código aberto poderiam ser criadas para ajudar de alguma forma em cada técnica. Mesmo para o Planejamento Estratégico, alguns frameworks de código aberto como o DISARM podem ser criados para combater os esforços adversários.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00067",
+                "name": "Denigrate the recipient/ project (of online funding)",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 14,
+                "description": "Reduzir a credibilidade de grupos por trás de campanhas de financiamento ligadas à desinformação.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00077",
+                "name": "Active defence: run TA15 \"develop people” - not recommended",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 15,
+                "description": "Desenvolver redes de comunidades e influenciadores em torno do combate à desinformação. Combiná-los com os criadores de desinformação.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00093",
+                "name": "Influencer code of conduct",
+                "type": "Defesa",
+                "cost": 4,
+                "power": 16,
+                "description": "Estabelecer um código de conduta personalizado para indivíduos com muitos seguidores. Pode ser um código de conduta da plataforma; também pode ser um código da comunidade.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00133",
+                "name": "Deplatform Account*",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 14,
+                "description": "Nota: Semelhante a 'Deplatform People', mas menos genérico. Talvez ambos devam ser mantidos.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00135",
+                "name": "Deplatform message groups and/or message boards",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 11,
+                "description": "Duas linhas mescladas aqui.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00155",
+                "name": "Ban incident actors from funding sites",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 12,
+                "description": "Banir criadores e divulgadores de desinformação de sites de financiamento.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00160",
+                "name": "find and train influencers",
+                "type": "Defesa",
+                "cost": 4,
+                "power": 17,
+                "description": "Identificar influenciadores-chave (por exemplo, usar análise de rede), depois entrar em contato com os usuários identificados e oferecer suporte, seja através de treinamento ou recursos.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00162",
+                "name": "Unravel/target the Potemkin villages",
+                "type": "Defesa",
+                "cost": 9,
+                "power": 44,
+                "description": "A narrativa do Kremlin se estende por constelações de organizações da 'sociedade civil', partidos políticos, igrejas e outros atores. Moscou utiliza think tanks, grupos de direitos humanos, observadores eleitorais, grupos de integração eurasiana e grupos ortodoxos.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00172",
+                "name": "social media source removal",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 13,
+                "description": "Removendo contas, páginas, grupos, por exemplo, remoção de página do Facebook.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00189",
+                "name": "Ensure that platforms are taking down flagged accounts",
+                "type": "Defesa",
+                "cost": 4,
+                "power": 19,
+                "description": "Usar análise/monitoramento contínuo de perfis 'sinalizados'. Confirmar se as plataformas estão removendo ativamente as contas sinalizadas e aumentar a pressão através de, por exemplo, organizações governamentais para incentivar a remoção.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00197",
+                "name": "remove suspicious accounts",
+                "type": "Defesa",
+                "cost": 4,
+                "power": 17,
+                "description": "Denúncia padrão para perfis falsos (problemas de identidade). Inclui detectar contas sequestradas e realocá-las - se possível, de volta aos proprietários originais.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "C00203",
+                "name": "Stop offering press credentials to propaganda outlets",
+                "type": "Defesa",
+                "cost": 3,
+                "power": 13,
+                "description": "Remover o acesso a eventos de imprensa oficiais de atores conhecidos de desinformação.",
+                "parent_tactic": "TA15"
+              },
+              {
+                "id": "T0009",
+                "name": "Create fake experts",
+                "type": "Ataque",
+                "cost": 4,
+                "power": -18,
+                "description": "Histórias plantadas ou promovidas em operações de propaganda computacional muitas vezes fazem uso de especialistas fabricados do nada, às vezes especificamente para a própria história.",
+                "parent_tactic": "TA16"
+              },
+              {
+                "id": "T0009.001",
+                "name": "Utilize Academic/Pseudoscientific Justifications",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -12,
+                "description": "Utilizar Justificativas Acadêmicas/Pseudocientíficas.",
+                "parent_tactic": "TA16"
+              },
+              {
+                "id": "T0011",
+                "name": "Compromise legitimate accounts",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -14,
+                "description": "Invadir ou assumir o controle de contas legítimas para distribuir desinformação ou conteúdo prejudicial.",
+                "parent_tactic": "TA16"
+              },
+              {
+                "id": "T0097",
+                "name": "Create personas",
+                "type": "Ataque",
+                "cost": 5,
+                "power": -23,
+                "description": "Criar pessoas falsas, muitas vezes com contas em várias plataformas. Essas personas podem ser tão simples quanto um nome, podem conter um pouco mais de informações como localização, fotos de perfil, história de fundo, ou podem ser efetivamente sustentadas com indicadores como documentos de identidade falsos.",
+                "parent_tactic": "TA16"
+              },
+              {
+                "id": "T0097.001",
+                "name": "Backstop personas",
+                "type": "Ataque",
+                "cost": 4,
+                "power": -18,
+                "description": "Criar outros ativos/dossiê/cobertura/relacionamentos falsos e/ou conexões ou documentos, sites, assinaturas, atribuições, para estabelecer/aumentar/inflar a credibilidade/verossimilhança.",
+                "parent_tactic": "TA16"
+              },
+              {
+                "id": "T0098",
+                "name": "Establish Inauthentic News Sites",
+                "type": "Ataque",
+                "cost": 6,
+                "power": -29,
+                "description": "A propaganda computacional moderna faz uso de um quadro de sites de notícias impostores que se espalham globalmente. Esses sites, às vezes motivados por preocupações outras que não a propaganda - por exemplo, receita baseada em cliques - muitas vezes têm alguns marcadores superficiais de autenticidade, como nome e design do site. Mas muitos podem ser rapidamente expostos com referência à sua propriedade, histórico de reportagens e detalhes de publicidade.",
+                "parent_tactic": "TA16"
+              },
+              {
+                "id": "T0098.001",
+                "name": "Create Inauthentic News Sites",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -11,
+                "description": "Criar Sites de Notícias Não Autênticos.",
+                "parent_tactic": "TA16"
+              },
+              {
+                "id": "T0098.002",
+                "name": "Leverage Existing Inauthentic News Sites",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -12,
+                "description": "Aproveitar Sites de Notícias Não Autênticos Existentes.",
+                "parent_tactic": "TA16"
+              },
+              {
+                "id": "T0099",
+                "name": "Prepare Assets Impersonating Legitimate Entities",
+                "type": "Ataque",
+                "cost": 11,
+                "power": -55,
+                "description": "Uma operação de influência pode preparar ativos que se passam por entidades legítimas para ocultar ainda mais a identidade de sua rede e adicionar uma camada de legitimidade ao seu conteúdo. Os usuários terão mais probabilidade de acreditar e menos probabilidade de verificar notícias de fontes reconhecíveis do que de sites desconhecidos. Entidades legítimas podem incluir veículos de notícias autênticos, figuras públicas, organizações ou entidades estatais.",
+                "parent_tactic": "TA16"
+              },
+              {
+                "id": "T0099.001",
+                "name": "Astroturfing",
+                "type": "Ataque",
+                "cost": 6,
+                "power": -26,
+                "description": "Astroturfing ocorre quando uma operação de influência se disfarça de movimento ou organização de base que apoia as narrativas da operação. Ao contrário dos ataques 'borboleta', o astroturfing visa aumentar a aparência de apoio popular à causa da operação e não se infiltra em grupos existentes para desacreditar seus objetivos.",
+                "parent_tactic": "TA16"
+              },
+              {
+                "id": "T0099.002",
+                "name": "Spoof/parody account/site",
+                "type": "Ataque",
+                "cost": 6,
+                "power": -29,
+                "description": "Uma operação de influência pode preparar ativos que se passam por entidades legítimas para ocultar ainda mais a identidade de sua rede e adicionar uma camada de legitimidade ao seu conteúdo. Os usuários terão mais probabilidade de acreditar e menos probabilidade de verificar notícias de fontes reconhecíveis do que de sites desconhecidos.",
+                "parent_tactic": "TA16"
+              },
+              {
+                "id": "T0100",
+                "name": "Co-opt Trusted Sources",
+                "type": "Ataque",
+                "cost": 5,
+                "power": -25,
+                "description": "Uma operação de influência pode cooptar fontes confiáveis, infiltrando-se ou reaproveitando uma fonte para alcançar um público-alvo através de redes existentes e anteriormente confiáveis. Fontes confiáveis cooptadas podem incluir: veículos de notícias nacionais ou locais, publicações de pesquisa ou acadêmicas, blogs ou sites online.",
+                "parent_tactic": "TA16"
+              },
+              {
+                "id": "T0100.001",
+                "name": "Co-Opt Trusted Individuals",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -11,
+                "description": "Cooptar Indivíduos Confiáveis.",
+                "parent_tactic": "TA16"
+              },
+              {
+                "id": "T0100.002",
+                "name": "Co-Opt Grassroots Groups",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -11,
+                "description": "Cooptar Grupos de Base.",
+                "parent_tactic": "TA16"
+              },
+              {
+                "id": "T0100.003",
+                "name": "Co-opt Influencers",
+                "type": "Ataque",
+                "cost": 2,
+                "power": -10,
+                "description": "Cooptar Influenciadores.",
+                "parent_tactic": "TA16"
+              },
+              {
+                "id": "T0049",
+                "name": "Flooding the Information Space",
+                "type": "Ataque",
+                "cost": 5,
+                "power": -22,
+                "description": "Inundar e/ou atacar em massa os feeds de canais de mídia social e/ou hashtags com um volume excessivo de conteúdo para controlar/moldar as conversas online e/ou abafar os pontos de vista opostos. Bots e/ou trolls patrióticos são ferramentas eficazes para alcançar este efeito.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0049.001",
+                "name": "Trolls amplify and manipulate",
+                "type": "Ataque",
+                "cost": 7,
+                "power": -35,
+                "description": "Usar trolls para amplificar e/ou manipular narrativas. Perfis falsos/sockpuppets operando para apoiar indivíduos/narrativas de todo o espectro político. Operando com ênfase crescente na promoção de conteúdo local e na promoção de usuários reais do Twitter que geram seu próprio conteúdo político, muitas vezes divisivo.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0049.002",
+                "name": "Hijack existing hashtag",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -12,
+                "description": "Assumir o controle de uma hashtag existente para aumentar a exposição.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0049.003",
+                "name": "Bots Amplify via Automated Forwarding and Reposting",
+                "type": "Ataque",
+                "cost": 10,
+                "power": -50,
+                "description": "Encaminhamento e repostagem automatizados referem-se à proliferação de conteúdo da operação por meios automatizados, como inteligência artificial ou bots de mídia social. Uma operação de influência pode usar atividade automatizada para aumentar a exposição do conteúdo sem dedicar os recursos, incluindo pessoal e tempo, tradicionalmente necessários para encaminhar e republicar conteúdo. Use bots para amplificar narrativas acima dos limites do algoritmo.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0049.004",
+                "name": "Utilize Spamoflauge",
+                "type": "Ataque",
+                "cost": 10,
+                "power": -48,
+                "description": "Spamoflauge refere-se à prática de disfarçar mensagens de spam como legítimas. Spam refere-se ao uso de sistemas de mensagens eletrônicas para enviar mensagens não solicitadas ou indesejadas em massa. Métodos simples incluem substituir letras por números para enganar filtros de spam baseados em palavras-chave. Operações de influência podem usar spamoflauge para evitar sistemas de filtragem de spam e aumentar a probabilidade de o público-alvo receber as mensagens da operação.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0049.005",
+                "name": "Conduct Swarming",
+                "type": "Ataque",
+                "cost": 6,
+                "power": -28,
+                "description": "Swarming (ataque em enxame) refere-se ao uso coordenado de contas para sobrecarregar o espaço de informação com o conteúdo da operação. Ao contrário da inundação de informações, o swarming se concentra exclusivamente em um evento ou ator específico, em vez de uma narrativa geral.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0049.006",
+                "name": "Conduct Keyword Squatting",
+                "type": "Ataque",
+                "cost": 6,
+                "power": -29,
+                "description": "Keyword squatting refere-se à criação de conteúdo online, como sites, artigos ou contas de mídia social, em torno de um termo específico otimizado para mecanismos de busca para sobrecarregar os resultados da pesquisa para esse termo e manipular a narrativa em torno dele.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0049.007",
+                "name": "Inauthentic Sites Amplify News and Narratives",
+                "type": "Ataque",
+                "cost": 4,
+                "power": -16,
+                "description": "Sites não autênticos circulam histórias de postagem cruzada e amplificam narrativas. Muitas vezes, esses sites não têm expediente, assinaturas ou atribuição.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0118",
+                "name": "Amplify Existing Narrative",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -15,
+                "description": "Uma operação de influência pode amplificar narrativas existentes que se alinhem com suas narrativas para apoiar os objetivos operacionais.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0119",
+                "name": "Cross-Posting",
+                "type": "Ataque",
+                "cost": 5,
+                "power": -25,
+                "description": "A postagem cruzada refere-se a postar a mesma mensagem em várias discussões na Internet, plataformas de mídia social ou contas, ou grupos de notícias ao mesmo tempo para aumentar as chances de exposição do conteúdo ao público-alvo.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0119.001",
+                "name": "Post Across Groups",
+                "type": "Ataque",
+                "cost": 4,
+                "power": -18,
+                "description": "Uma operação de influência pode postar conteúdo em vários grupos para espalhar narrativas e conteúdo para novas comunidades dentro dos públicos-alvo ou para novos públicos-alvo.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0119.002",
+                "name": "Post Across Platform",
+                "type": "Ataque",
+                "cost": 5,
+                "power": -25,
+                "description": "Uma operação de influência pode postar conteúdo em várias plataformas para espalhar narrativas para novas comunidades. A postagem cruzada também pode remover a oposição e o contexto, ajudando a narrativa a se espalhar com menos oposição na plataforma de destino.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0119.003",
+                "name": "Post Across Disciplines",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -11,
+                "description": "Postar Entre Disciplinas.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0120",
+                "name": "Incentivize Sharing",
+                "type": "Ataque",
+                "cost": 4,
+                "power": -18,
+                "description": "Incentivar o compartilhamento de conteúdo refere-se a ações que encorajam os usuários a compartilhar o conteúdo eles mesmos, reduzindo a necessidade da própria operação de postar e promover seu próprio conteúdo.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0120.001",
+                "name": "Use Affiliate Marketing Programs",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -11,
+                "description": "Usar Programas de Marketing de Afiliados.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0120.002",
+                "name": "Use Contests and Prizes",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -11,
+                "description": "Usar Concursos e Prêmios.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0121",
+                "name": "Manipulate Platform Algorithm",
+                "type": "Ataque",
+                "cost": 8,
+                "power": -38,
+                "description": "Manipular o algoritmo de uma plataforma refere-se a conduzir atividades em uma plataforma de uma forma que vise intencionalmente seu algoritmo subjacente para aumentar a exposição do conteúdo, evitar a remoção de conteúdo ou beneficiar de outra forma a estratégia da operação.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0121.001",
+                "name": "Bypass Content Blocking",
+                "type": "Ataque",
+                "cost": 10,
+                "power": -49,
+                "description": "Contornar o bloqueio de conteúdo refere-se a ações tomadas para contornar as medidas de segurança da rede que impedem os usuários de acessar certos servidores ou esferas online. Uma operação de influência pode contornar o bloqueio de conteúdo para proliferar seu conteúdo em áreas restritas da internet.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0122",
+                "name": "Direct Users to Alternative Platforms",
+                "type": "Ataque",
+                "cost": 8,
+                "power": -36,
+                "description": "Direcionar usuários para plataformas alternativas refere-se a encorajar os usuários a se moverem da plataforma em que visualizaram inicialmente o conteúdo da operação e a se engajarem com o conteúdo em canais de informação alternativos. Uma operação pode direcionar os usuários para diversificar seus canais de informação.",
+                "parent_tactic": "TA17"
+              },
+              {
+                "id": "T0047",
+                "name": "Censor social media as a political force",
+                "type": "Ataque",
+                "cost": 4,
+                "power": -18,
+                "description": "Usar influência política ou o poder do estado para parar comentários críticos nas mídias sociais. Remoções de conteúdo solicitadas/impulsionadas pelo governo (ver relatórios de Transparência do Google).",
+                "parent_tactic": "TA18"
+              },
+              {
+                "id": "T0048",
+                "name": "Harass",
+                "type": "Ataque",
+                "cost": 6,
+                "power": -27,
+                "description": "Ameaçar ou assediar os crentes de narrativas opostas refere-se ao uso de técnicas de intimidação, incluindo cyberbullying e doxing, para desencorajar os oponentes a expressarem sua discordância.",
+                "parent_tactic": "TA18"
+              },
+              {
+                "id": "T0048.001",
+                "name": "Boycott/\"Cancel\" Opponents",
+                "type": "Ataque",
+                "cost": 6,
+                "power": -28,
+                "description": "A cultura do cancelamento refere-se ao fenômeno em que indivíduos se abstêm coletivamente de apoiar um indivíduo, organização, negócio ou outra entidade, geralmente após uma controvérsia real ou falsificada. Uma operação de influência pode explorar a cultura do cancelamento enfatizando o comportamento problemático ou contestado de um adversário e apresentando seu próprio conteúdo como uma alternativa.",
+                "parent_tactic": "TA18"
+              },
+              {
+                "id": "T0048.002",
+                "name": "Harass People Based on Identities",
+                "type": "Ataque",
+                "cost": 4,
+                "power": -18,
+                "description": "Exemplos incluem identidades sociais como gênero, sexualidade, raça, etnia, religião, habilidade, nacionalidade, etc., bem como papéis e ocupações como jornalista ou ativista.",
+                "parent_tactic": "TA18"
+              },
+              {
+                "id": "T0048.003",
+                "name": "Threaten to Dox",
+                "type": "Ataque",
+                "cost": 7,
+                "power": -33,
+                "description": "Doxing refere-se a assédio online no qual indivíduos divulgam publicamente informações privadas sobre outro indivíduo, incluindo nomes, endereços, informações de emprego, fotos, membros da família e outras informações confidenciais. Uma operação de influência pode fazer doxing em sua oposição para encorajar indivíduos alinhados com as narrativas da operação a assediar os indivíduos doxados.",
+                "parent_tactic": "TA18"
+              },
+              {
+                "id": "T0048.004",
+                "name": "Dox",
+                "type": "Ataque",
+                "cost": 7,
+                "power": -33,
+                "description": "Doxing refere-se a assédio online no qual indivíduos divulgam publicamente informações privadas sobre outro indivíduo, incluindo nomes, endereços, informações de emprego, fotos, membros da família e outras informações confidenciais. Uma operação de influência pode fazer doxing em sua oposição para encorajar indivíduos alinhados com as narrativas da operação a assediar os indivíduos doxados.",
+                "parent_tactic": "TA18"
+              },
+              {
+                "id": "T0123",
+                "name": "Control Information Environment through Offensive Cyberspace Operations",
+                "type": "Ataque",
+                "cost": 5,
+                "power": -22,
+                "description": "Controlar o ambiente de informação através de operações ofensivas no ciberespaço usa ferramentas e técnicas cibernéticas para alterar a trajetória do conteúdo no espaço de informação para priorizar as mensagens da operação ou bloquear as mensagens da oposição.",
+                "parent_tactic": "TA18"
+              },
+              {
+                "id": "T0123.001",
+                "name": "Delete Opposing Content",
+                "type": "Ataque",
+                "cost": 5,
+                "power": -25,
+                "description": "A exclusão de conteúdo oposto refere-se à remoção de conteúdo que entra em conflito com as narrativas operacionais de plataformas selecionadas. Uma operação de influência pode excluir conteúdo oposto para censurar informações contraditórias do público-alvo, permitindo que as narrativas da operação tenham prioridade no espaço de informação.",
+                "parent_tactic": "TA18"
+              },
+              {
+                "id": "T0123.002",
+                "name": "Block Content",
+                "type": "Ataque",
+                "cost": 4,
+                "power": -20,
+                "description": "O bloqueio de conteúdo refere-se a ações tomadas para restringir o acesso à Internet ou tornar certas áreas da Internet inacessíveis. Uma operação de influência pode restringir o conteúdo com base em atributos de rede e conteúdo.",
+                "parent_tactic": "TA18"
+              },
+              {
+                "id": "T0123.003",
+                "name": "Destroy Information Generation Capabilities",
+                "type": "Ataque",
+                "cost": 8,
+                "power": -40,
+                "description": "Destruir as capacidades de geração de informações refere-se a ações tomadas para limitar, degradar ou incapacitar de outra forma a capacidade de um ator de gerar informações conflitantes. Uma operação de influência pode destruir as capacidades de geração de informações de um ator para limitar a exposição de conteúdo conflitante ao público-alvo e saturar o espaço de informação com suas próprias narrativas.",
+                "parent_tactic": "TA18"
+              },
+              {
+                "id": "T0123.004",
+                "name": "Conduct Server Redirect",
+                "type": "Ataque",
+                "cost": 6,
+                "power": -30,
+                "description": "Um redirecionamento de servidor, também conhecido como redirecionamento de URL, ocorre quando um servidor encaminha automaticamente um usuário de um URL para outro usando linguagens de script do lado do servidor. Uma operação de influência pode conduzir um redirecionamento de servidor para desviar membros do público-alvo de um site para outro sem o seu conhecimento.",
+                "parent_tactic": "TA18"
+              },
+              {
+                "id": "T0124",
+                "name": "Suppress Opposition",
+                "type": "Ataque",
+                "cost": 5,
+                "power": -23,
+                "description": "Os operadores podem suprimir a oposição explorando as ferramentas e processos de moderação de conteúdo da plataforma, como denunciar conteúdo não violador às plataformas para remoção e instigar atores da oposição a tomar ações que resultem em ação da plataforma ou desaprovação do público-alvo.",
+                "parent_tactic": "TA18"
+              },
+              {
+                "id": "T0124.001",
+                "name": "Report Non-Violative Opposing Content",
+                "type": "Ataque",
+                "cost": 8,
+                "power": -37,
+                "description": "Denunciar conteúdo oposto refere-se a notificar e fornecer uma instância de violação das diretrizes e políticas de conduta de uma plataforma. Uma operação pode alavancar os regulamentos de direitos autorais para enganar as mídias sociais e plataformas da web a remover conteúdo oposto, manipulando o conteúdo para parecer que viola as leis de direitos autorais.",
+                "parent_tactic": "TA18"
+              },
+              {
+                "id": "T0124.002",
+                "name": "Goad People into Harmful Action (Stop Hitting Yourself)",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -15,
+                "description": "Instigar as pessoas a ações que violem os termos de serviço ou que levem à remoção de seu conteúdo ou contas.",
+                "parent_tactic": "TA18"
+              },
+              {
+                "id": "T0124.003",
+                "name": "Exploit Platform TOS/Content Moderation",
+                "type": "Ataque",
+                "cost": 3,
+                "power": -11,
+                "description": "Explorar os Termos de Serviço da Plataforma/Moderação de Conteúdo.",
+                "parent_tactic": "TA18"
+              },
+              {
+                "id": "T0125",
+                "name": "Platform Filtering",
+                "type": "Ataque",
+                "cost": 5,
+                "power": -22,
+                "description": "A filtragem de plataforma refere-se à descontextualização da informação à medida que as alegações cruzam as plataformas (de Joan Donovan).",
+                "parent_tactic": "TA18"
+              },
+                {
+                  "id": "T0109",
+                  "name": "Consumer Review Networks",
+                  "type": "Ataque",
+                  "cost": 4,
+                  "power": -18,
+                  "description": "Plataformas para encontrar, avaliar e compartilhar informações sobre marcas, produtos, serviços, restaurantes, destinos de viagem, etc. Exemplos incluem Yelp, TripAdvisor, etc.",
+                  "parent_tactic": "TA07"
+                },
+                {
+                  "id": "T0110",
+                  "name": "Formal Diplomatic Channels",
+                  "type": "Ataque",
+                  "cost": 5,
+                  "power": -25,
+                  "description": "Aproveitar canais diplomáticos formais e tradicionais para se comunicar com governos estrangeiros (documentos escritos, reuniões, cúpulas, visitas diplomáticas, etc). Este tipo de diplomacia é conduzido por diplomatas de uma nação com diplomatas e outros funcionários de outra nação ou organização internacional.",
+                  "parent_tactic": "TA07"
+                },
+                {
+                  "id": "T0111",
+                  "name": "Traditional Media",
+                  "type": "Ataque",
+                  "cost": 3,
+                  "power": -12,
+                  "description": "Exemplos incluem TV, Jornal, Rádio, etc.",
+                  "parent_tactic": "TA07"
+                },
+                {
+                  "id": "T0111.001",
+                  "name": "TV",
+                  "type": "Ataque",
+                  "cost": 2,
+                  "power": -10,
+                  "description": "TV",
+                  "parent_tactic": "TA07"
+                },
+                {
+                  "id": "T0111.002",
+                  "name": "Newspaper",
+                  "type": "Ataque",
+                  "cost": 2,
+                  "power": -10,
+                  "description": "Jornal",
+                  "parent_tactic": "TA07"
+                },
+                {
+                  "id": "T0111.003",
+                  "name": "Radio",
+                  "type": "Ataque",
+                  "cost": 2,
+                  "power": -10,
+                  "description": "Rádio",
+                  "parent_tactic": "TA07"
+                },
+                {
+                  "id": "T0112",
+                  "name": "Email",
+                  "type": "Ataque",
+                  "cost": 4,
+                  "power": -16,
+                  "description": "Entregar conteúdo e narrativas via e-mail. Isso pode incluir o uso de gerenciamento de listas ou mensagens direcionadas individualmente de alto valor.",
+                  "parent_tactic": "TA07"
+                },
+                {
+                  "id": "C00090",
+                  "name": "Fake engagement system",
+                  "type": "Defesa",
+                  "cost": 4,
+                  "power": 16,
+                  "description": "Criar 'honeypots' (iscas) para que os criadores de desinformação se engajem, e reduzir os recursos que eles têm disponíveis para campanhas de desinformação.",
+                  "parent_tactic": "TA07"
+                },
+                {
+                  "id": "C00097",
+                  "name": "Require use of verified identities to contribute to poll or comment",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 14,
+                  "description": "Reduzir a inundação de enquetes, aceitando comentários ou votos apenas de contas verificadas.",
+                  "parent_tactic": "TA07"
+                },
+                {
+                  "id": "C00098",
+                  "name": "Revocation of allowlisted or \"verified\" status",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 13,
+                  "description": "Remover selos de verificação, etc., de contas conhecidas de desinformação.",
+                  "parent_tactic": "TA07"
+                },
+                {
+                  "id": "C00099",
+                  "name": "Strengthen verification methods",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 13,
+                  "description": "Melhorar os métodos de verificação de conteúdo disponíveis para grupos, indivíduos, etc.",
+                  "parent_tactic": "TA07"
+                },
+                {
+                  "id": "C00101",
+                  "name": "Create friction by rate-limiting engagement",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 14,
+                  "description": "Criar atrito para os participantes. Inclui dificultar a votação repetida e limitar o número de encaminhamentos.",
+                  "parent_tactic": "TA07"
+                },
+                {
+                  "id": "C00103",
+                  "name": "Create a bot that engages / distract trolls",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 14,
+                  "description": "Esta é uma medida reativa, não ativa ('honeypots' são ativos). É uma medida controlada pela plataforma.",
+                  "parent_tactic": "TA07"
+                },
+                {
+                  "id": "C00105",
+                  "name": "Buy more advertising than misinformation creators",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 14,
+                  "description": "Mudar a influência e os algoritmos publicando mais anúncios em espaços do que os criadores de desinformação.",
+                  "parent_tactic": "TA07"
+                },
+                {
+                  "id": "C00195",
+                  "name": "Redirect searches away from disinformation or extremist content",
+                  "type": "Defesa",
+                  "cost": 5,
+                  "power": 21,
+                  "description": "Usar o Google AdWords para identificar instâncias em que as pessoas pesquisam no Google sobre histórias específicas de notícias falsas ou temas de propaganda. Inclui Monetizar o SEO centrista, subsidiando a diferença de cliques maiores em direção a conteúdo extremista.",
+                  "parent_tactic": "TA07"
+                },
+                {
+                  "id": "T0020",
+                  "name": "Trial content",
+                  "type": "Ataque",
+                  "cost": 4,
+                  "power": -18,
+                  "description": "Testar iterativamente o desempenho do incidente (mensagens, conteúdo, etc.), por exemplo, teste A/B de métricas de engajamento de manchete/conteúdo; taxas de conversão de site e/ou campanha de financiamento.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "T0039",
+                  "name": "Bait legitimate influencers",
+                  "type": "Ataque",
+                  "cost": 11,
+                  "power": -54,
+                  "description": "A credibilidade em um ambiente de mídia social é muitas vezes uma função do tamanho da rede de um usuário. Ao visar pessoas e organizações de alta influência com narrativas e conteúdo projetados para apelar a seus impulsos emocionais ou ideológicos, as campanhas de influência podem adicionar credibilidade percebida às suas mensagens.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "T0042",
+                  "name": "Seed Kernel of truth",
+                  "type": "Ataque",
+                  "cost": 11,
+                  "power": -52,
+                  "description": "Envolver mentiras ou contexto/fatos alterados em torno de verdades. As campanhas de influência buscam minar uma narrativa comum ou promover uma narrativa preferida pelo invasor. Quando as mensagens usam relatos factuais para promover esses ajustes, é menos provável que sejam descartadas de imediato.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "T0044",
+                  "name": "Seed distortions",
+                  "type": "Ataque",
+                  "cost": 4,
+                  "power": -16,
+                  "description": "Tentar uma grande variedade de mensagens nas primeiras horas em torno de um incidente ou evento, para dar um relato ou impressão enganosa.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "T0045",
+                  "name": "Use fake experts",
+                  "type": "Ataque",
+                  "cost": 4,
+                  "power": -20,
+                  "description": "Usar os falsos especialistas que foram criados durante a fase 'Estabelecer Legitimidade'. Pseudo-especialistas são ativos descartáveis que muitas vezes aparecem uma vez e depois desaparecem. Dão 'credibilidade' à desinformação. Aproveitam-se do viés de credencial.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "T0046",
+                  "name": "Use Search Engine Optimization",
+                  "type": "Ataque",
+                  "cost": 4,
+                  "power": -20,
+                  "description": "Manipular métricas de engajamento de conteúdo (ex: Reddit e Twitter) para influenciar/impactar os resultados de busca de notícias (ex: Google), também eleva manchetes da RT e Sputnik nos e-mails de alerta de notícias do Google. Também conhecido como 'Black-hat SEO'.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "T0113",
+                  "name": "Employ Commercial Analytic Firms",
+                  "type": "Ataque",
+                  "cost": 6,
+                  "power": -28,
+                  "description": "Empresas de análise comercial coletam dados sobre as atividades do público-alvo e avaliam os dados para detectar tendências, como conteúdo que recebe altas taxas de cliques. Uma operação de influência pode empregar essas empresas para facilitar a coleta externa sobre seu público-alvo, complicando os esforços de atribuição e adaptando melhor o conteúdo às preferências do público.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "C00100",
+                  "name": "Hashtag jacking",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 13,
+                  "description": "Postar grandes volumes de conteúdo não relacionado em hashtags de desinformação conhecidas.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "C00112",
+                  "name": "\"Prove they are not an op!\"",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 14,
+                  "description": "Desafiar os criadores de desinformação a provar que não são uma operação de informação.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "C00113",
+                  "name": "Debunk and defuse a fake expert / credentials.",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 14,
+                  "description": "Desmascarar falsos especialistas, suas credenciais e, potencialmente, também a qualidade de sua audiência.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "C00114",
+                  "name": "Don't engage with payloads",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 11,
+                  "description": "Parar de repassar desinformação.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "C00115",
+                  "name": "Expose actor and intentions",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 12,
+                  "description": "Desmascarar criadores e divulgadores de desinformação.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "C00116",
+                  "name": "Provide proof of involvement",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 14,
+                  "description": "Construir e publicar informações sobre o envolvimento de grupos, etc., em incidentes de desinformação.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "C00117",
+                  "name": "Downgrade / de-amplify so message is seen by fewer people",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 11,
+                  "description": "Rotular e promover o combate à desinformação.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "C00118",
+                  "name": "Repurpose images with new text",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 13,
+                  "description": "Adicionar texto de contramensagem a imagens usadas em incidentes de desinformação.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "C00119",
+                  "name": "Engage payload and debunk.",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 12,
+                  "description": "Desmascarar o conteúdo de desinformação. Fornecer link para os fatos.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "C00120",
+                  "name": "Open dialogue about design of platforms to produce different outcomes",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 13,
+                  "description": "Redesenhar plataformas e algoritmos para reduzir a eficácia da desinformação.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "C00121",
+                  "name": "Tool transparency and literacy for channels people follow.",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 14,
+                  "description": "Tornar os algoritmos nas plataformas explicáveis e visíveis para as pessoas que usam essas plataformas.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "C00136",
+                  "name": "Microtarget most likely targets then send them countermessages",
+                  "type": "Defesa",
+                  "cost": 4,
+                  "power": 16,
+                  "description": "Encontrar comunidades com maior probabilidade de serem alvo de campanhas de desinformação e enviar-lhes contramensagens ou indicações de fontes de informação.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "C00154",
+                  "name": "Ask media not to report false information",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 15,
+                  "description": "Treinar a mídia para identificar e responder à desinformação, e pedir que não publiquem ou transmitam a desinformação que encontrarem.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "C00184",
+                  "name": "Media exposure",
+                  "type": "Defesa",
+                  "cost": 3,
+                  "power": 12,
+                  "description": "Destacar atividades e atores de desinformação na mídia.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "C00188",
+                  "name": "Newsroom/Journalist training to counter influence moves",
+                  "type": "Defesa",
+                  "cost": 5,
+                  "power": 21,
+                  "description": "Inclui influência de SEO. Inclui a promoção de um 'padrão mais elevado de jornalismo': treinamento de jornalismo 'seria útil, especialmente para a comunidade online'. Inclui Fortalecer a mídia local: Melhorar a eficácia dos veículos de mídia locais.",
+                  "parent_tactic": "TA08"
+                },
+                {
+                  "id": "T0114",
+                  "name": "Deliver Ads",
+                  "type": "Ataque",
+                  "cost": 3,
+                  "power": -13,
+                  "description": "Entregar conteúdo através de qualquer forma de mídia paga ou publicidade.",
+                  "parent_tactic": "TA09"
+                },
+                {
+                  "id": "T0114.001",
+                  "name": "Social media",
+                  "type": "Ataque",
+                  "cost": 2,
+                  "power": -10,
+                  "description": "Mídia Social",
+                  "parent_tactic": "TA09"
+                },
+                {
+                  "id": "T0114.002",
+                  "name": "Traditional Media",
+                  "type": "Ataque",
+                  "cost": 3,
+                  "power": -12,
+                  "description": "Exemplos incluem TV, Rádio, Jornal, outdoors.",
+                  "parent_tactic": "TA09"
+                },
+                {
+                  "id": "T0115",
+                  "name": "Post Content",
+                  "type": "Ataque",
+                  "cost": 3,
+                  "power": -14,
+                  "description": "Entregar conteúdo postando através de mídia própria (ativos que o operador controla).",
+                  "parent_tactic": "TA09"
+                },
+                {
+                  "id": "T0115.001",
+                  "name": "Share Memes",
+                  "type": "Ataque",
+                  "cost": 7,
+                  "power": -33,
+                  "description": "Memes são um dos tipos de artefato mais importantes em toda a propaganda computacional. Eles unem referência e comentário; imagem e narrativa; emoção e mensagem. Os memes são uma ferramenta poderosa e o coração das campanhas de influência modernas.",
+                  "parent_tactic": "TA09"
+                },
+                {
+                  "id": "T0115.002",
+                  "name": "Post Violative Content to Provoke Takedown and Backlash",
+                  "type": "Ataque",
+                  "cost": 3,
+                  "power": -12,
+                  "description": "Postar Conteúdo Inapropriado para Provocar Remoção e Reação Negativa.",
+                  "parent_tactic": "TA09"
+                }]
